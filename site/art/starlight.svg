@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" fill="#d9e3ff">
+  <defs>
+    <radialGradient id="aura">
+      <stop stop-color="#b4cdff" stop-opacity=".68"/>
+      <stop offset=".35" stop-color="#99c3ff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#94bbff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="star">
+      <circle r="6" fill="url(#aura)"/><circle r="1"/>
+    </g>
+    <g id="flare">
+      <circle r="13" fill="url(#aura)"/>
+      <path fill="#fff" d="M0-8 .7-.9 6 0 .7.9 0 8-.7.9-6 0-.7-.9Z"/>
+    </g>
+  </defs>
+  <g opacity=".62">
+    <use href="#star" x="52" y="460"/><use href="#star" x="168" y="171"/><use href="#star" x="806" y="83"/>
+    <use href="#star" x="485" y="134"/><use href="#star" x="407" y="209"/><use href="#star" x="602" y="152"/>
+    <use href="#star" x="565" y="388"/><use href="#star" x="665" y="421"/><use href="#star" x="554" y="701"/>
+    <use href="#star" x="367" y="652"/><use href="#star" x="897" y="129"/><use href="#star" x="1218" y="185"/>
+    <use href="#star" x="626" y="289"/><use href="#star" x="688" y="232"/><use href="#star" x="1099" y="395"/>
+    <use href="#star" x="1234" y="587"/><use href="#star" x="1297" y="273"/><use href="#star" x="1229" y="643"/>
+    <use href="#flare" x="693" y="336"/><use href="#flare" x="1253" y="227"/>
+  </g>
+  <path d="M118 174h1m-25 60h.5m230-170h1m57 85h.8M30 240h1m495-55h1m-13 59h.5m192-177h1M464 622h1m92-58h.8m24-132h1m4 3h.6M98 664h1m110-11h.9m392-58h1m25-272h1M81 321h.7m356 125h1m114-202h.7m34 31h1m19-20h1m-60 40h.8m-4 3h.7M288 696h.9m326-48h.7m108-71h1m170-440h1m50-10h1M611 470h1m-35 16h1m-4 8h.7M1151 328h1m98 103h1m77 120h1M1291 155h1m51 85h.7M1308 639h1m-154 29h1m98-167h.8M700 175h1m30 48h1m-65 16h1m521-124h1m37 11h1m-24 88h1m-27 352h.8" stroke="#e2edff" stroke-width="1.4" opacity=".54"/>
+</svg>

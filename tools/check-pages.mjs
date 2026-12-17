@@ -66,6 +66,8 @@ try {
     await snap('desktop',1440,900);
     await snap('laptop',1280,720);
     await snap('phone',390,844);
+    assert.ok(await page.getByRole('button',{name:'狂野猩，未解锁'}).isVisible());
+    assert.ok(await page.evaluate(()=>document.querySelector('#cards').getBoundingClientRect().bottom<=innerHeight+1));
     await snap('small',360,740);
     await snap('tablet',768,1024);
     await snap('landscape',915,412);
@@ -73,7 +75,13 @@ try {
     for(const pose of ['hand','mount','head','full']){
       await click('[data-action='+pose+']');
       assert.equal(await viewport.getAttribute('data-focus'),pose);
-      if(pose==='hand'||pose==='mount') await page.screenshot({path:out+'/'+pose+'.png'});
+      if(pose==='hand'||pose==='mount'){
+        await page.screenshot({path:out+'/'+pose+'.png'});
+        if(pose==='mount'){
+          await snap('mount-mobile',390,844);
+          await page.setViewportSize({width:1366,height:810});
+        }
+      }
     }
     const box=await viewport.boundingBox();
     const x=box.x+box.width/2,y=box.y+box.height/2;
@@ -81,6 +89,11 @@ try {
     await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x+140,y+10,{steps:3});await page.mouse.up();
     assert.ok(!before.equals(await viewport.screenshot()));
     for(const cmd of ['next','prev','in','out','reset'])await click('[data-action='+cmd+']');
+    await click('[data-action=in]');
+    await page.waitForSelector('#viewport[data-cropped]');
+    assert.equal(await page.locator('.platform').isVisible(),false);
+    await click('[data-action=reset]');
+    await page.waitForSelector('#viewport:not([data-free]) .platform');
     await page.locator('canvas').press('ArrowRight');
     for(const sel of ['[data-move=storm]','[data-move=wings]','#help']){
       await click(sel);
@@ -93,7 +106,8 @@ try {
     await click('[data-faction=cars]');
     assert.equal(await page.locator('.closed').count(),7);
     await snap('locked',1280,800);
-    await click('[data-name="急先锋"]');
+    await snap('locked-mobile',375,812);
+    await click('#cards [data-name="急先锋"]');
     assert.equal(await page.locator('#hero').textContent(),'急先锋');
     assert.equal(await namedHeading('急先锋'),1);
     await click('#back');

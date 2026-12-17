@@ -19,8 +19,7 @@ function select(name) {
   for (const el of all('#sealed,.seal')) el.hidden = !locked;
   $('#hero').textContent = $('#hero').dataset.name = name;
   $('#hero').setAttribute('aria-label',name);
-  $('#rank').textContent = factions[clan] + (locked ? '' : ' · 战王');
-  $('.rank use').setAttribute('href','#'+clan);
+  $('#rank').textContent = factions[clan];
   all('.card').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.name === name)));
   document.title = name + ' · 百变机兽之洛洛历险记 · 角色档案';
 }
@@ -28,22 +27,30 @@ function changeClan(clan) {
   document.body.dataset.clan = clan;
   all('[data-faction]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.faction===clan)));
   const names = roster[clan];
-  $('#progress').textContent = '已解锁  ' + Number(names.includes(available)) + ' / ' + names.length;
   $('#cards').replaceChildren(...names.map(name=>{
     const b = document.createElement('button');
     const locked = name!==available;
     b.className = 'card '+(locked?'closed':'open');
     b.dataset.name = name;
-    b.innerHTML = '<span class="face" aria-hidden="true"><svg class="mark"><use href="#'+clan+'"/></svg></span>' +
+    b.setAttribute('aria-label',locked ? name+'，未解锁' : name);
+    b.innerHTML = (locked ? '<svg aria-hidden="true"><use href="#lock"/></svg>'
+      : '<span class="portrait"><img alt="" src="'+portrait+'"></span>') +
       '<span class="cardname">'+name+'</span>' +
-      (locked ? '<span class="state"><svg aria-hidden="true"><use href="#lock"/></svg>未解锁</span>' : '');
-    if (!locked) b.querySelector('.face').style.backgroundImage='url("'+portrait+'")';
-    b.onclick = () => select(name);
+      (locked ? '<span class="state">未解锁</span>' : '');
+    b.onclick = () => {
+      select(name);
+      if ($('#cards').scrollWidth > $('#cards').clientWidth) {
+        b.scrollIntoView({block:'nearest',inline:'nearest'});
+      }
+    };
     return b;
   }));
+  $('#cards').scrollLeft=0;
   select(names[0]);
 }
-for (const b of all('[data-faction]')) b.onclick = () => changeClan(b.dataset.faction);
+for (const b of all('[data-faction]')) b.onclick = () => {
+  if (b.getAttribute('aria-pressed')!=='true') changeClan(b.dataset.faction);
+};
 $('#back').onclick = () => {changeClan('beasts'); $('[data-faction=beasts]').focus()};
 changeClan('beasts');
 

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 346 100">
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2=".07" y2="1">
+      <stop stop-color="#fff"/><stop offset=".54" stop-color="#f8faff"/><stop offset="1" stop-color="#cfdaed"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#silver)" transform="translate(21 0) skewX(-11)">
+    <!-- 猛 -->
+    <path d="M3 5 13 4 21 12 34 2 34 17 28 23Q35 39 34 66L33 84Q33 96 21 96H7L2 83H17L19 62 0 78 1 61 20 42 18 32 1 45 2 30 13 21Z"/>
+    <path d="M37 5H104L102 16 82 26H105V37H78V43L70 51H52L48 41H63V37H36V26H63V22L78 16H37Z"/>
+    <path fill-rule="evenodd" d="M39 55H102V83H107L102 95H34L36 83H39ZM51 66V83H57V66ZM68 66V83H74V66ZM85 66V83H91V66Z"/>
+    <!-- 虎 -->
+    <path transform="translate(112)" d="M44 2H60V7H98L94 16H60V20H105L101 37H88L90 30H30V50Q30 86 3 98L4 79Q14 66 14 46V20H44ZM49 32H64V38L86 35 84 45 64 48V52H83L89 46H102L99 55 92 62H55L49 56V50L33 52 34 42 49 40ZM38 66H84V83H98L105 77 102 92 97 95H76L69 89V77H53Q49 94 22 98L27 87Q38 82 38 66Z"/>
+    <!-- 王 -->
+    <path transform="translate(225)" d="M9 8H101L95 22H62V42H98L93 56H62V80H105L99 95H1L4 80H44V56H9L11 42H44V22H6Z"/>
+  </g>
+</svg>

@@ -69,7 +69,12 @@ export async function show(stage,fail) {
     pending=true;
     requestAnimationFrame(()=>{
       pending=false;
-      if (stage.clientWidth) renderer.render(scene,camera);
+      if (!stage.clientWidth) return;
+      // The decorative ellipse is aligned to the standing view, never to a floating close-up.
+      const angled = Math.abs(orbit.getPolarAngle()-Math.PI/2) > rad(11);
+      stage.toggleAttribute('data-free', angled || Math.abs(camera.zoom-1) > .02);
+      stage.toggleAttribute('data-cropped', camera.zoom > 1.04);
+      renderer.render(scene,camera);
     });
   }
   function resize(){

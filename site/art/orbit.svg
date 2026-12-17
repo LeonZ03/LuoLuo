@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 148" fill="none">
+  <defs>
+    <linearGradient id="rim" x1="0" x2="1">
+      <stop stop-color="#a9b9fd" stop-opacity=".1"/><stop offset=".1" stop-color="#abb8fa" stop-opacity=".68"/>
+      <stop offset=".36" stop-color="#91affc" stop-opacity=".2"/><stop offset=".58" stop-color="#a191eb" stop-opacity=".4"/>
+      <stop offset=".87" stop-color="#c6bffc" stop-opacity=".78"/><stop offset="1" stop-color="#877ed2" stop-opacity=".1"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#9595f3" stop-opacity=".35"/><stop offset=".76" stop-color="#8888f1" stop-opacity=".15"/><stop offset="1" stop-color="#535cc1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pool"><stop stop-color="#dddfff" stop-opacity=".4"/><stop offset="1" stop-color="#5a83ec" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="480" cy="72" rx="478" ry="72" fill="url(#haze)"/>
+  <ellipse cx="480" cy="72" rx="393" ry="42" fill="url(#pool)"/>
+  <ellipse cx="480" cy="72" rx="375" ry="41.5" stroke="url(#rim)" stroke-width="1.6"/>
+  <path d="M62 77C31 46 245 18 470 19M902 70C889 39 693 21 526 19M73 86C224 142 743 142 883 87" stroke="url(#rim)" stroke-opacity=".65"/>
+  <path d="M108 78Q122 90 199 100M756 100Q829 92 852 78" stroke="#e4eaff" stroke-width="1.5" stroke-linecap="round" opacity=".6"/>
+</svg>
