@@ -1,8 +1,8 @@
 {
-  "revision": "Humanoid H6.1",
+  "revision": "Humanoid H6.2",
   "visual_approval": false,
-  "meshes": 300,
-  "triangles": 664272,
+  "meshes": 295,
+  "triangles": 658624,
   "groups": 22,
   "audit": [
     {
@@ -123,13 +123,13 @@
       "volume": 0.0934772
     },
     {
-      "name": "MH6_Thorax_Collar_inset_-1",
-      "controls": 108,
-      "triangles": 848,
+      "name": "MH6_Thorax_Gorget",
+      "controls": 248,
+      "triangles": 1968,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0009242
+      "volume": 0.0016592
     },
     {
       "name": "MH6_Thorax_Side_fold_-1",
@@ -139,15 +139,6 @@
       "degenerate": 0,
       "self_intersections": 0,
       "volume": 0.000784
-    },
-    {
-      "name": "MH6_Thorax_Collar_inset_1",
-      "controls": 108,
-      "triangles": 848,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0009242
     },
     {
       "name": "MH6_Thorax_Side_fold_1",
@@ -633,16 +624,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0186248
-    },
-    {
-      "name": "MH6_L_Arm_Elbow_band",
-      "controls": 8,
-      "triangles": 188,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0103777
+      "volume": 0.0091925
     },
     {
       "name": "MH6_L_Forearm_Bracer",
@@ -705,70 +687,70 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.191807
+      "volume": 0.1271574
     },
     {
-      "name": "MH6_L_Forearm_Violet_spur",
-      "controls": 108,
-      "triangles": 792,
+      "name": "MH6_L_Forearm_Cuff_bow",
+      "controls": 184,
+      "triangles": 5760,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0606019
+      "volume": 0.0768914
     },
     {
-      "name": "MH6_L_Forearm_Cuff_link_-1",
+      "name": "MH6_L_Forearm_Cuff_hinge_-1",
       "controls": 64,
       "triangles": 508,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0093123
+      "volume": 0.0073835
     },
     {
-      "name": "MH6_L_Forearm_Cuff_gem_-1",
-      "controls": 312,
-      "triangles": 2400,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0124581
-    },
-    {
-      "name": "MH6_L_Forearm_Cuff_pivot_-1",
-      "controls": 312,
-      "triangles": 2400,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0060429
-    },
-    {
-      "name": "MH6_L_Forearm_Cuff_link_1",
+      "name": "MH6_L_Forearm_Cuff_pin_-1",
       "controls": 64,
       "triangles": 508,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0093123
+      "volume": 0.0097443
     },
     {
-      "name": "MH6_L_Forearm_Cuff_gem_1",
-      "controls": 312,
-      "triangles": 2400,
+      "name": "MH6_L_Forearm_Bow_pin_-1",
+      "controls": 64,
+      "triangles": 508,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0124581
+      "volume": 0.007422
     },
     {
-      "name": "MH6_L_Forearm_Cuff_pivot_1",
-      "controls": 312,
-      "triangles": 2400,
+      "name": "MH6_L_Forearm_Cuff_hinge_1",
+      "controls": 64,
+      "triangles": 508,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0060429
+      "volume": 0.0073835
+    },
+    {
+      "name": "MH6_L_Forearm_Cuff_pin_1",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0097443
+    },
+    {
+      "name": "MH6_L_Forearm_Bow_pin_1",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.007422
     },
     {
       "name": "MH6_L_Hand_Palm",
@@ -777,16 +759,43 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.324003
+      "volume": 0.2440266
     },
     {
-      "name": "MH6_L_Hand_Metacarpal",
+      "name": "MH6_L_Hand_Thenar",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.1808106
+      "volume": 0.0650732
+    },
+    {
+      "name": "MH6_L_Hand_Grip_bar",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0379843
+    },
+    {
+      "name": "MH6_L_Hand_Finger_joint_0",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0278339
+    },
+    {
+      "name": "MH6_L_Hand_Proximal_0",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.014395
     },
     {
       "name": "MH6_L_Hand_Knuckle_0",
@@ -795,25 +804,43 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0134418
+      "volume": 0.0100642
     },
     {
-      "name": "MH6_L_Hand_Grip_0",
+      "name": "MH6_L_Hand_Finger_pad_0",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0070672
+      "volume": 0.0008302
     },
     {
-      "name": "MH6_L_Hand_Fold_0",
+      "name": "MH6_L_Hand_Fingertip_0",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.005997
+      "volume": 0.0070988
+    },
+    {
+      "name": "MH6_L_Hand_Finger_joint_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0278339
+    },
+    {
+      "name": "MH6_L_Hand_Proximal_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.014395
     },
     {
       "name": "MH6_L_Hand_Knuckle_1",
@@ -822,25 +849,43 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0134418
+      "volume": 0.0100642
     },
     {
-      "name": "MH6_L_Hand_Grip_1",
+      "name": "MH6_L_Hand_Finger_pad_1",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0070672
+      "volume": 0.0008302
     },
     {
-      "name": "MH6_L_Hand_Fold_1",
+      "name": "MH6_L_Hand_Fingertip_1",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.005997
+      "volume": 0.0070988
+    },
+    {
+      "name": "MH6_L_Hand_Finger_joint_2",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0278338
+    },
+    {
+      "name": "MH6_L_Hand_Proximal_2",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.014395
     },
     {
       "name": "MH6_L_Hand_Knuckle_2",
@@ -849,70 +894,34 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0134418
+      "volume": 0.0100641
     },
     {
-      "name": "MH6_L_Hand_Grip_2",
+      "name": "MH6_L_Hand_Finger_pad_2",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0070672
+      "volume": 0.0008302
     },
     {
-      "name": "MH6_L_Hand_Fold_2",
+      "name": "MH6_L_Hand_Fingertip_2",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.005997
-    },
-    {
-      "name": "MH6_L_Hand_Knuckle_3",
-      "controls": 8,
-      "triangles": 188,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0134418
-    },
-    {
-      "name": "MH6_L_Hand_Grip_3",
-      "controls": 8,
-      "triangles": 188,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0070672
-    },
-    {
-      "name": "MH6_L_Hand_Fold_3",
-      "controls": 8,
-      "triangles": 188,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.005997
+      "volume": 0.0070988
     },
     {
       "name": "MH6_L_Hand_Thumb_base",
-      "controls": 8,
-      "triangles": 188,
+      "controls": 312,
+      "triangles": 2400,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0249939
-    },
-    {
-      "name": "MH6_L_Hand_Thumb_tip",
-      "controls": 8,
-      "triangles": 188,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0149018
+      "volume": 0.0228714
     },
     {
       "name": "MH6_L_Hand_Thumb_joint",
@@ -921,70 +930,43 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.008535
+      "volume": 0.014082
     },
     {
-      "name": "MH6_L_Hand_Guard_arc_-1",
-      "controls": 216,
-      "triangles": 1696,
+      "name": "MH6_L_Hand_Thumb_hinge",
+      "controls": 8,
+      "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0460176
+      "volume": 0.005711
     },
     {
-      "name": "MH6_L_Hand_Guard_arc_1",
-      "controls": 216,
-      "triangles": 1696,
+      "name": "MH6_L_Hand_Thumb_tip",
+      "controls": 8,
+      "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0460176
+      "volume": 0.0100278
     },
     {
-      "name": "MH6_L_Hand_Arc_bridge_0",
-      "controls": 40,
-      "triangles": 316,
+      "name": "MH6_L_Hand_Guard",
+      "controls": 80,
+      "triangles": 608,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0241605
-    },
-    {
-      "name": "MH6_L_Hand_Arc_bridge_1",
-      "controls": 40,
-      "triangles": 316,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0241605
-    },
-    {
-      "name": "MH6_L_Hand_Arc_bridge_2",
-      "controls": 40,
-      "triangles": 316,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0241605
-    },
-    {
-      "name": "MH6_L_Hand_Talon_high",
-      "controls": 96,
-      "triangles": 720,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0579081
+      "volume": 0.0643865
     },
     {
       "name": "MH6_L_Hand_Talon_0",
-      "controls": 96,
-      "triangles": 720,
+      "controls": 84,
+      "triangles": 624,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.061298
+      "volume": 0.0268699
     },
     {
       "name": "MH6_L_Hand_Talon_1",
@@ -993,16 +975,25 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.084277
+      "volume": 0.0534975
     },
     {
       "name": "MH6_L_Hand_Talon_2",
+      "controls": 96,
+      "triangles": 720,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.052966
+    },
+    {
+      "name": "MH6_L_Hand_Talon_3",
       "controls": 84,
       "triangles": 624,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0245144
+      "volume": 0.0169044
     },
     {
       "name": "MH6_Pack_Dorsal_plate",
@@ -1038,7 +1029,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0356248
+      "volume": 0.0145982
     },
     {
       "name": "MH6_Pack_Tab_1",
@@ -1065,7 +1056,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0356248
+      "volume": 0.0145982
     },
     {
       "name": "MH6_Pack_Spine",
@@ -1083,7 +1074,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0343809
+      "volume": 0.0310059
     },
     {
       "name": "MH6_Pack_Spine_face",
@@ -1092,43 +1083,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0150626
-    },
-    {
-      "name": "MH6_Pack_Back_rivet_-1_395",
-      "controls": 24,
-      "triangles": 572,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 7.77e-05
-    },
-    {
-      "name": "MH6_Pack_Back_rivet_-1_448",
-      "controls": 24,
-      "triangles": 572,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 7.77e-05
-    },
-    {
-      "name": "MH6_Pack_Back_rivet_1_395",
-      "controls": 24,
-      "triangles": 572,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 7.77e-05
-    },
-    {
-      "name": "MH6_Pack_Back_rivet_1_448",
-      "controls": 24,
-      "triangles": 572,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 7.77e-05
+      "volume": 0.0141786
     },
     {
       "name": "MH6_Pack_Fluting_0",
@@ -1137,7 +1092,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0972137
+      "volume": 0.0813724
     },
     {
       "name": "MH6_Pack_Ring_0",
@@ -1164,7 +1119,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0972137
+      "volume": 0.0813724
     },
     {
       "name": "MH6_Pack_Ring_1",
@@ -1191,7 +1146,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0972137
+      "volume": 0.0813724
     },
     {
       "name": "MH6_Pack_Ring_2",
@@ -1218,7 +1173,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0972137
+      "volume": 0.0813724
     },
     {
       "name": "MH6_Pack_Ring_3",
@@ -1245,7 +1200,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0972137
+      "volume": 0.0813724
     },
     {
       "name": "MH6_Pack_Ring_4",
@@ -1272,7 +1227,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0972137
+      "volume": 0.0813724
     },
     {
       "name": "MH6_Pack_Ring_5",
@@ -1299,7 +1254,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0972137
+      "volume": 0.0813724
     },
     {
       "name": "MH6_Pack_Ring_6",
@@ -1347,22 +1302,40 @@
       "volume": 0.0537881
     },
     {
-      "name": "MH6_Pack_Rear_coupling",
-      "controls": 8,
-      "triangles": 188,
+      "name": "MH6_Pack_Fairing",
+      "controls": 144,
+      "triangles": 1056,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.114281
+      "volume": 0.0915433
     },
     {
-      "name": "MH6_Pack_Tail_joint",
+      "name": "MH6_Pack_Tail_seat",
       "controls": 64,
       "triangles": 508,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0234142
+      "volume": 0.0099715
+    },
+    {
+      "name": "MH6_Pack_Tail_joint",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0150341
+    },
+    {
+      "name": "MH6_Pack_Tail_collar",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0082414
     },
     {
       "name": "MH6_Tail_Tail",
@@ -1371,7 +1344,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.2692907
+      "volume": 0.2507001
     },
     {
       "name": "MH6_L_Thigh_Hip_journal",
@@ -1417,15 +1390,6 @@
       "degenerate": 0,
       "self_intersections": 0,
       "volume": 0.2103087
-    },
-    {
-      "name": "MH6_L_Thigh_Lower_tab",
-      "controls": 72,
-      "triangles": 560,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0006704
     },
     {
       "name": "MH6_L_Thigh_Knee",
@@ -1929,16 +1893,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0186248
-    },
-    {
-      "name": "MH6_R_Arm_Elbow_band",
-      "controls": 8,
-      "triangles": 188,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0103777
+      "volume": 0.0091925
     },
     {
       "name": "MH6_R_Arm_Elbow_seat",
@@ -1948,6 +1903,24 @@
       "degenerate": 0,
       "self_intersections": 0,
       "volume": 0.102358
+    },
+    {
+      "name": "MH6_R_Forearm_Bow_pin_-1",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.007422
+    },
+    {
+      "name": "MH6_R_Forearm_Bow_pin_1",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.007422
     },
     {
       "name": "MH6_R_Forearm_Bracer",
@@ -1995,58 +1968,49 @@
       "volume": 0.5544651
     },
     {
-      "name": "MH6_R_Forearm_Cuff_gem_-1",
-      "controls": 312,
-      "triangles": 2400,
+      "name": "MH6_R_Forearm_Cuff_bow",
+      "controls": 184,
+      "triangles": 5760,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0124581
+      "volume": 0.0768914
     },
     {
-      "name": "MH6_R_Forearm_Cuff_gem_1",
-      "controls": 312,
-      "triangles": 2400,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0124581
-    },
-    {
-      "name": "MH6_R_Forearm_Cuff_link_-1",
+      "name": "MH6_R_Forearm_Cuff_hinge_-1",
       "controls": 64,
       "triangles": 508,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0093123
+      "volume": 0.0073835
     },
     {
-      "name": "MH6_R_Forearm_Cuff_link_1",
+      "name": "MH6_R_Forearm_Cuff_hinge_1",
       "controls": 64,
       "triangles": 508,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0093123
+      "volume": 0.0073835
     },
     {
-      "name": "MH6_R_Forearm_Cuff_pivot_-1",
-      "controls": 312,
-      "triangles": 2400,
+      "name": "MH6_R_Forearm_Cuff_pin_-1",
+      "controls": 64,
+      "triangles": 508,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0060429
+      "volume": 0.0097443
     },
     {
-      "name": "MH6_R_Forearm_Cuff_pivot_1",
-      "controls": 312,
-      "triangles": 2400,
+      "name": "MH6_R_Forearm_Cuff_pin_1",
+      "controls": 64,
+      "triangles": 508,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0060429
+      "volume": 0.0097443
     },
     {
       "name": "MH6_R_Forearm_Elbow_cap",
@@ -2058,139 +2022,112 @@
       "volume": 0.1231239
     },
     {
-      "name": "MH6_R_Forearm_Violet_spur",
-      "controls": 108,
-      "triangles": 792,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0606019
-    },
-    {
       "name": "MH6_R_Forearm_Wrist",
       "controls": 64,
       "triangles": 508,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.191807
+      "volume": 0.1271573
     },
     {
-      "name": "MH6_R_Hand_Arc_bridge_0",
-      "controls": 40,
-      "triangles": 316,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0241605
-    },
-    {
-      "name": "MH6_R_Hand_Arc_bridge_1",
-      "controls": 40,
-      "triangles": 316,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0241605
-    },
-    {
-      "name": "MH6_R_Hand_Arc_bridge_2",
-      "controls": 40,
-      "triangles": 316,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0241605
-    },
-    {
-      "name": "MH6_R_Hand_Fold_0",
+      "name": "MH6_R_Hand_Finger_joint_0",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.005997
+      "volume": 0.0278339
     },
     {
-      "name": "MH6_R_Hand_Fold_1",
+      "name": "MH6_R_Hand_Finger_joint_1",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.005997
+      "volume": 0.0278339
     },
     {
-      "name": "MH6_R_Hand_Fold_2",
+      "name": "MH6_R_Hand_Finger_joint_2",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.005997
+      "volume": 0.0278338
     },
     {
-      "name": "MH6_R_Hand_Fold_3",
+      "name": "MH6_R_Hand_Finger_pad_0",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.005997
+      "volume": 0.0008302
     },
     {
-      "name": "MH6_R_Hand_Grip_0",
+      "name": "MH6_R_Hand_Finger_pad_1",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0070672
+      "volume": 0.0008302
     },
     {
-      "name": "MH6_R_Hand_Grip_1",
+      "name": "MH6_R_Hand_Finger_pad_2",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0070672
+      "volume": 0.0008302
     },
     {
-      "name": "MH6_R_Hand_Grip_2",
+      "name": "MH6_R_Hand_Fingertip_0",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0070672
+      "volume": 0.0070988
     },
     {
-      "name": "MH6_R_Hand_Grip_3",
+      "name": "MH6_R_Hand_Fingertip_1",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0070672
+      "volume": 0.0070988
     },
     {
-      "name": "MH6_R_Hand_Guard_arc_-1",
-      "controls": 216,
-      "triangles": 1696,
+      "name": "MH6_R_Hand_Fingertip_2",
+      "controls": 8,
+      "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0460176
+      "volume": 0.0070988
     },
     {
-      "name": "MH6_R_Hand_Guard_arc_1",
-      "controls": 216,
-      "triangles": 1696,
+      "name": "MH6_R_Hand_Grip_bar",
+      "controls": 64,
+      "triangles": 508,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0460176
+      "volume": 0.0379843
+    },
+    {
+      "name": "MH6_R_Hand_Guard",
+      "controls": 80,
+      "triangles": 608,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0643865
     },
     {
       "name": "MH6_R_Hand_Knuckle_0",
@@ -2199,7 +2136,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0134418
+      "volume": 0.0100642
     },
     {
       "name": "MH6_R_Hand_Knuckle_1",
@@ -2208,7 +2145,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0134418
+      "volume": 0.0100642
     },
     {
       "name": "MH6_R_Hand_Knuckle_2",
@@ -2217,25 +2154,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0134418
-    },
-    {
-      "name": "MH6_R_Hand_Knuckle_3",
-      "controls": 8,
-      "triangles": 188,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0134418
-    },
-    {
-      "name": "MH6_R_Hand_Metacarpal",
-      "controls": 8,
-      "triangles": 188,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.1808106
+      "volume": 0.0100641
     },
     {
       "name": "MH6_R_Hand_Palm",
@@ -2244,16 +2163,43 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.324003
+      "volume": 0.2440266
     },
     {
-      "name": "MH6_R_Hand_Talon_0",
-      "controls": 96,
-      "triangles": 720,
+      "name": "MH6_R_Hand_Proximal_0",
+      "controls": 8,
+      "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.061298
+      "volume": 0.014395
+    },
+    {
+      "name": "MH6_R_Hand_Proximal_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.014395
+    },
+    {
+      "name": "MH6_R_Hand_Proximal_2",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.014395
+    },
+    {
+      "name": "MH6_R_Hand_Talon_0",
+      "controls": 84,
+      "triangles": 624,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0268699
     },
     {
       "name": "MH6_R_Hand_Talon_1",
@@ -2262,34 +2208,52 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.084277
+      "volume": 0.0534975
     },
     {
       "name": "MH6_R_Hand_Talon_2",
-      "controls": 84,
-      "triangles": 624,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0245144
-    },
-    {
-      "name": "MH6_R_Hand_Talon_high",
       "controls": 96,
       "triangles": 720,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0579081
+      "volume": 0.052966
     },
     {
-      "name": "MH6_R_Hand_Thumb_base",
+      "name": "MH6_R_Hand_Talon_3",
+      "controls": 84,
+      "triangles": 624,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0169044
+    },
+    {
+      "name": "MH6_R_Hand_Thenar",
       "controls": 8,
       "triangles": 188,
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0249939
+      "volume": 0.0650732
+    },
+    {
+      "name": "MH6_R_Hand_Thumb_base",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0228714
+    },
+    {
+      "name": "MH6_R_Hand_Thumb_hinge",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005711
     },
     {
       "name": "MH6_R_Hand_Thumb_joint",
@@ -2298,7 +2262,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.008535
+      "volume": 0.014082
     },
     {
       "name": "MH6_R_Hand_Thumb_tip",
@@ -2307,7 +2271,7 @@
       "open_or_nonmanifold": 0,
       "degenerate": 0,
       "self_intersections": 0,
-      "volume": 0.0149018
+      "volume": 0.0100278
     },
     {
       "name": "MH6_R_Thigh_Haunch",
@@ -2380,15 +2344,6 @@
       "degenerate": 0,
       "self_intersections": 0,
       "volume": 0.1859792
-    },
-    {
-      "name": "MH6_R_Thigh_Lower_tab",
-      "controls": 72,
-      "triangles": 560,
-      "open_or_nonmanifold": 0,
-      "degenerate": 0,
-      "self_intersections": 0,
-      "volume": 0.0006704
     },
     {
       "name": "MH6_R_Thigh_Rear_patella",
@@ -2751,6 +2706,14 @@
     "bust": [
       -17,
       4
+    ],
+    "hand": [
+      12,
+      1
+    ],
+    "mount": [
+      -153,
+      -8
     ]
   },
   "span": 11.34,

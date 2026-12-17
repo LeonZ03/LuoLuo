@@ -1,8 +1,8 @@
 {
-  "meshes": 300,
-  "triangles": 664272,
+  "meshes": 295,
+  "triangles": 658624,
   "materials": 30,
-  "glb_bytes": 11917840,
+  "glb_bytes": 11902036,
   "passed": true,
   "checks": [
     "closed parts",
@@ -20,7 +20,8 @@
     "detail views",
     "isolated mantle",
     "Blender control quads",
-    "tail clearance"
+    "tail seating and clearance",
+    "three fingers and four talons per hand"
   ],
   "groups": 22
 }

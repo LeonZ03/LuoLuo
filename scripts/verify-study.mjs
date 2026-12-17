@@ -16,7 +16,7 @@ export async function verifyStudy(part) {
   const project = '/menghu-'+study+'.blend';
   await mkdir(work, {recursive:true});
   const audit = JSON.parse(await readFile(src+'/build-report.json','utf8'));
-  assert.equal(audit.revision,figure ? 'Humanoid H6.1' : 'H6.1');
+  assert.equal(audit.revision,figure ? 'Humanoid H6.2' : 'H6.1');
   const file = await readFile(src+model);
   const blend = await readFile('assets/blender'+project);
   assert.equal(file.toString('ascii',0,4),'glTF');
@@ -36,6 +36,10 @@ export async function verifyStudy(part) {
     const assembly = JSON.parse(await readFile(src+'/assembly.json','utf8'));
     assert.equal(assembly.triangles,audit.triangles);
     assert.ok(assembly.tail_clear_of_limbs && !assembly.detached_parts.length);
+    assert.equal(assembly.tail_seated,true);
+    assert.equal(assembly.grip_fingers,3);
+    assert.equal(assembly.talons_per_side,4);
+    assert.equal(assembly.grounded_pads,8);
     assert.equal(cage.quads.length,assembly.mantle_quads_per_side);
     assert.ok(cage.quads.every(f=>f.length===4 && new Set(f).size===4));
     assert.equal(cage.positions.length/3,audit.audit.find(o=>o.name===cage.name).controls);
@@ -62,7 +66,8 @@ export async function verifyStudy(part) {
     && !item.degenerate && item.volume>0));
   const count = gltf.meshes.flatMap(m=>m.primitives).reduce((n,p)=>n+gltf.accessors[p.indices].count/3,0);
   assert.equal(count,audit.triangles);
-  for(const base of [preview,'dist/studies/'+study]){
+  {
+    const base = preview;
     assert.ok(file.equals(await readFile(base+model)));
     assert.ok(blend.equals(await readFile(base+project)));
     const js = await readFile(base+'/viewer.js','utf8');
@@ -117,10 +122,10 @@ export async function verifyStudy(part) {
         await page.screenshot({path:work+'/mantle-'+name+'.png',clip});
       }
       await button('mode','paint').click();
-      for (const focus of ['head','chest','hand','legs','full']) {
+      for (const focus of ['head','chest','hand','mount','legs','full']) {
         await button('focus',focus).click();
         assert.equal(await stage.getAttribute('data-focus'),focus);
-        if (focus==='head' || focus==='hand') await page.screenshot({path:work+'/web-'+focus+'.png'});
+        if (focus==='head' || focus==='hand' || focus==='mount') await page.screenshot({path:work+'/web-'+focus+'.png'});
       }
     }
     for(const mode of ['clay','wire','paint']){
@@ -174,7 +179,7 @@ export async function verifyStudy(part) {
     if(figure) {
       report.groups = audit.groups;
       report.checks.push('H6.1 head assembly','arm and leg pivots','bottom view',
-        'detail views','isolated mantle','Blender control quads','tail clearance');
+        'detail views','isolated mantle','Blender control quads','tail seating and clearance','three fingers and four talons per hand');
       await compose(['front','angle','side','inside','wire','flow'].map(n=>work+'/mantle-'+n+'.png'),
         472,472,'shoulder');
       for(const view of Object.keys(audit.angles)){

@@ -80,13 +80,27 @@ for side,sign in (('L',1),('R',-1)):
                   quads=[list(poly.vertices) for poly in net.polygons])
         (OUT/'shoulder-cage.json').write_text(json.dumps(cage,separators=(',',':'))+'\n',encoding='utf8')
 
+# Verify the closed grip and attachment chain on the evaluated surfaces.
+for side in ('L','R'):
+    hand='MH6_'+side+'_Hand_'
+    assert sum(k.startswith(hand+'Knuckle_') for k in trees)==3
+    assert sum(k.startswith(hand+'Talon_') for k in trees)==4
+    assert trees[hand+'Grip_bar'].overlap(trees[hand+'Guard'])
+    for i in range(4):
+        tooth=hand+'Talon_'+str(i)
+        assert trees[hand+'Guard'].overlap(trees[tooth]),tooth
+    assert not any(k.startswith(hand+'Arc_bridge') for k in trees)
 tail=trees['MH6_Tail_Tail']
+assert tail.overlap(trees['MH6_Pack_Tail_collar'])
+assert trees['MH6_Pack_Tail_collar'].overlap(trees['MH6_Pack_Tail_joint'])
+assert not tail.overlap(trees['MH6_Pack_Fairing'])
 assert not any(tail.overlap(tree) for name,tree in trees.items()
                if name.startswith(('MH6_L_', 'MH6_R_')))
 report = dict(meshes=len(objects), triangles=triangles, bounds=bounds,
               mantle_quads_per_side=len(net.polygons), cavity_roofs=openings,
               head_depth=round(-bpy.data.objects['MH6_Head'].matrix_world.translation.y,5),
-              tail_clear_of_limbs=True,
+              tail_clear_of_limbs=True, tail_seated=True,
+              grip_fingers=3, talons_per_side=4,
               grounded_pads=len(pads), detached_parts=sorted(unvisited))
 (OUT/'assembly.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf8')
 print('Saved assembly passed',report)

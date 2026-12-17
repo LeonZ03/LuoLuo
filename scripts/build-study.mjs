@@ -1,5 +1,5 @@
 import { build } from 'vite';
-import { readFile, writeFile, mkdir, copyFile, cp } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, copyFile } from 'node:fs/promises';
 import { gzipSync } from 'node:zlib';
 import { resolve } from 'node:path';
 
@@ -34,7 +34,5 @@ export async function buildStudy(part) {
   if (part==='humanoid') {
     await copyFile('docs/references/approved/humanoid-preview-decoded.png',out+'/reference.png');
   }
-  await cp(out,'dist/studies/'+study,{recursive:true});
-  if (part==='humanoid') await copyFile('public/index.html','dist/index.html');
   console.log('Ready: '+resolve(out,'index.html'));
 }

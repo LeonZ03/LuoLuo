@@ -33,7 +33,8 @@ SPAN = 11.34
 CENTER = Vector((0,0,(FLOOR-524)/UNIT))
 VIEWS = {'front':(0,3), 'three_quarter':(32,6), 'side':(90,0),
          'back':(180,3), 'rear_quarter':(-147,6), 'low':(-25,-9),
-         'top':(0,89.999),'bottom':(0,-89.999),'clay':(28,6),'bust':(-17,4)}
+         'top':(0,89.999),'bottom':(0,-89.999),'clay':(28,6),'bust':(-17,4),
+         'hand':(12,1),'mount':(-153,-8)}
 GROUPS = {}
 PARTS = []
 M = {}
@@ -238,18 +239,18 @@ def paint_strip(name,cast,rail,mat,offset=.6,thickness=1.7,sub=1):
 
 def palette():
     for key,c,metal,rough,coat in [
-        ('gold',(.99,.271,.001),.265,.283,.18),
-        ('amber',(.72,.118,.0015),.28,.34,.13),
-        ('saffron',(1,.366,.009),.27,.265,.19),
-        ('ochre',(.465,.075,.001),.26,.36,.06),
-        ('purple',(.185,.001,.411),.29,.305,.14),
-        ('violet',(.216,.001,.475),.29,.315,.102),
-        ('plum',(.078,.0016,.157),.3,.375,.10),
-        ('amethyst',(.125,.002,.254),.29,.34,.11),
-        ('jade',(.0007,.207,.176),.32,.302,.10),
-        ('lining',(.0007,.053,.045),.22,.405,.05),
-        ('turq',(.002,.302,.244),.38,.256,.17),
-        ('deep',(.0006,.046,.042),.37,.365,.08),
+        ('gold',(1,.218,.002),.085,.208,.21),
+        ('amber',(.755,.126,.002),.11,.28,.10),
+        ('saffron',(1,.319,.012),.095,.22,.16),
+        ('ochre',(.465,.075,.001),.12,.36,.06),
+        ('purple',(.178,.001,.268),.09,.415,.046),
+        ('violet',(.216,.002,.34),.125,.38,.06),
+        ('plum',(.067,.0009,.112),.105,.38,.04),
+        ('amethyst',(.118,.001,.193),.13,.375,.055),
+        ('jade',(.0005,.138,.12),.065,.48,.012),
+        ('lining',(.0006,.044,.037),.09,.51,.01),
+        ('turq',(.001,.206,.175),.105,.32,.055),
+        ('deep',(.0004,.05,.041),.095,.47,.025),
         ('stripe',(.007,.006,.009),.23,.355,.06),
         ('shadow',(.009,.006,.019),.21,.42,.04),
         ('scarlet',(.92,.023,.002),.13,.34,.08),
@@ -257,6 +258,11 @@ def palette():
         ('alloy',(.193,.2,.216),.71,.265,.10),
         ('chrome',(.57,.58,.61),.73,.245,.12)]:
         M[key]=h6.material('MH6 | '+key,c,metal,rough,coat)
+        shader=M[key].node_tree.nodes['Principled BSDF'].inputs
+        if key in ('jade','deep','lining','purple','violet','plum','amethyst'):
+            shader['Specular IOR Level'].default_value=.17
+        elif key in ('gold','saffron'):
+            shader['Coat Roughness'].default_value=.17
     M['scarlet'].node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value=(.16,.003,0,1)
     M['scarlet'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value=1
 
@@ -312,11 +318,17 @@ def breastplate():
                       (278,0,HEAD_DEPTH,50,46)],'amethyst',.88)
     drum('Throat',(0,252,HEAD_DEPTH),(0,278,HEAD_DEPTH),34,'shadow')
     cast=surface(core)
+    # Shallow orange crescent under the neck, following the chest curvature.
+    rows=[]
+    for j in range(31):
+        t=j/15-1
+        x=48*t
+        y=272+23*(1-t*t)**.84
+        w=1+8*(1-t*t)
+        rows.append([cast(point(x,y+k*w,220),Vector((0,1,0)),1.15)
+                     for k in (-.5,-.28,.28,.5)])
+    ribbon('Gorget',rows,'gold',3)
     for side in [-1,1]:
-        paint_strip('Collar_inset_'+str(side),cast,[
-            (282,side*16,side*33),(283,side*16,side*33),(295,side*16,side*33),
-            (304,side*16,side*33),(310,side*16,side*33),(311,side*16,side*33)
-        ],'amethyst',.65,2)
         paint_strip('Side_fold_'+str(side),cast,[
             (270,side*45,side*48),(281,side*45,side*48),(301,side*46,side*48),
             (320,side*46,side*48),(355,side*46,side*48),(390,side*45,side*47),
@@ -595,8 +607,7 @@ def arm():
            'gold stripe amber',.83,28,1,lean=.34,bands=[0,0,0,0,1,0,0,0,2,2])
     round_part('Elbow',(214,421,-4),(32,34,32),'purple')
     drum('Elbow_seat',(202,399,-4),(221,444,-4),26,'plum',3)
-    drum('Elbow_axis',(207,422,-19),(215,419,-38),17,'jade')
-    box('Elbow_band',(214,421,-4),(3.3,51,63),'plum',1.4,tilt=-23)
+    drum('Elbow_axis',(207,422,-13),(212,420,-33),12,'amethyst')
 
 
 def gauntlet():
@@ -616,64 +627,66 @@ def gauntlet():
         (18,146,(454,472,8.2,9,2,.56)),
         (23,153,(472,490,7.4,8,1.3,.54)),
         (32,151,(489,507,5.8,8,1,.66))])
-    # Small turquoise joint framed between the violet outer tab and silver arc.
-    drum('Wrist',(256,543,12),(277,599,18),32,'plum')
-    radial('Violet_spur',[(484,307,8,2,3),(492,310,8,8,12),(510,314,8,17,19),
-             (533,311,8,19,25),(551,307,8,12,21),(559,305,8,5,10)],'purple',.8,18,1)
-    for side in [-1,1]:
-        a=(271,538,14+side*59)
-        b=(302,524,14+side*44)
-        drum('Cuff_link_'+str(side),a,b,9,'jade')
-        round_part('Cuff_gem_'+str(side),a,(14,14,14),'turq')
-        round_part('Cuff_pivot_'+str(side),b,(11,11,11),'jade')
+    # A single purple bow wraps the outside of each wrist. The two short
+    # turquoise pins are its hinges, as seen from the palm in episode 18.
+    drum('Wrist',(256,543,12),(271,589,16),29,'plum')
+    rows=[]
+    for j in range(23):
+        a=pi*j/22
+        rows.append([point(289+(36+x)*sin(a),534-29*sin(a)+y,14+(58+x)*cos(a))
+                     for x,y in [(-10,-10),(-4,-16),(6,-16),(12,-10),(12,8),(6,13),(-7,13),(-10,8)]])
+    loft('Cuff_bow',rows,'purple',2)
+    for side in (-1,1):
+        d=14+side*56
+        drum('Cuff_hinge_'+str(side),(265,544,d),(292,532,d),9,'jade')
+        drum('Cuff_pin_'+str(side),(265,544,d-side*13),(265,544,d+side*9),12,'jade',2)
+        drum('Bow_pin_'+str(side),(292,532,d-side*2),(292,532,d+side*18),11,'turq',2)
 
 
 def hand():
-    round_part('Palm',(264,598,17),(37,41,41),'plum',.71)
-    box('Metacarpal',(273,585,21),(54,44,83),'gold',10,tilt=-21)
-    for j in range(4):
-        x=251+j*14.5
-        f=51-(j-1)**2*4.4
-        v=605+j*5.3
-        box('Knuckle_'+str(j),(x,v,f),(17.5,31,27),'gold',4.2,tilt=-23,pitch=-12)
-        box('Grip_'+str(j),(x-8,v+17,f-1),(17.8,20,23),'purple',4.6,tilt=-35)
-        box('Fold_'+str(j),(x-13,v+21,f-15),(17,20,20),'amber',4,tilt=-42)
-    box('Thumb_base',(234,581,19),(24,39,31),'purple',7,tilt=37)
-    box('Thumb_tip',(222,610,27),(23,29,26),'purple',6,tilt=6)
-    box('Thumb_joint',(227,597,24),(21,18,25),'plum',4,tilt=24)
-    # Silver, curved front and back arcs hold the stylised fan at the hand.
-    for side in [-1,1]:
-        sections=[]
-        for t in [0,.012]+[i/24 for i in range(1,24)]+[.988,1]:
-            angle=radians(mix(-73,96,t))
-            x,v=258+57*cos(angle),602+56*sin(angle)
-            h=5.4+4*sin(t*pi)
-            sections.append([point(x+cos(angle)*u*h,v+sin(angle)*u*h,17+side*(52+dz*10))
-                for u,dz in [(-1,-.73),(-.8,-1),(.76,-1),(1,-.65),(1,.65),(.76,1),(-.8,1),(-1,.73)]])
-        loft('Guard_arc_'+str(side),sections,'chrome',1)
-    for i,(x,v) in enumerate([(306,575),(313,617),(271,652)]):
-        drum('Arc_bridge_'+str(i),(x,v,-36),(x,v,70),8.6,'chrome',1.6,20)
-    # The short upper hook turns too rapidly for a centreline sweep. The
-    # concave and convex rails are independent section controls here.
+    # Palm frame. U follows the silver grip, P points out through the knuckles.
+    # Source close-ups show three fingers, one opposed thumb and one open guard.
+    def station(u,p,d):
+        return (268-.5878*u+.809*p,604+.809*u+.5878*p,15+d)
+    round_part('Palm',station(0,-8,-12),(39,39,30),'gold',.68)
+    box('Thenar',station(-4,-21,1),(35,53,40),'amber',9,tilt=36)
+    drum('Grip_bar',station(-61,0,10),station(61,0,10),10,'alloy',1.8)
+    for i in range(3):
+        u=(i-1)*24
+        offset=(0,3,-1.5)[i]
+        # Common violet joint with two orange armoured segments and a
+        # recessed knuckle between them. Tips wrap back towards the palm.
+        box('Finger_joint_'+str(i),station(u,8,13),(36,19,44),'plum',5,tilt=36)
+        box('Proximal_'+str(i),station(u,21+offset,6),(23,21.5,33),'gold',5.3,tilt=36)
+        box('Knuckle_'+str(i),station(u,14+offset,31),(27,22,19),'gold',4.5,tilt=36)
+        box('Finger_pad_'+str(i),station(u,10+offset,39),(12,16,5),'purple',2.1,tilt=36)
+        box('Fingertip_'+str(i),station(u,-10,27),(18,21,22),'gold',4.8,tilt=36)
+    # The thumb folds diagonally over the inside of the fist.
+    round_part('Thumb_base',station(-14,-29,17),(16,17,16),'purple',.7)
+    box('Thumb_joint',station(-5,-34,29),(24,32,21),'gold',5.5,tilt=10)
+    box('Thumb_hinge',station(9,-33,33),(19,18,19),'plum',4,tilt=20)
+    box('Thumb_tip',station(19,-28,37),(24,22,23),'gold',6,tilt=-18)
+    # A single flat, chamfered silver arch with a clear gap around the hand.
+    # The outer hooks are shorter than the two central swept teeth.
+    rail=[(-61,0),(-61,17),(-57,31),(-43,51),(-19,61),(19,61),(43,51),
+          (57,31),(61,17),(61,0)]
     rows=[]
-    for ax,ay,bx,by,d,r in [
-            (301,572,318,517,19,11),(305,579,323,519,20,14),
-            (312,589,338,537,20,18),(326,584,356,568,21,19),
-            (341,591,365,590,23,15),(355,608,369,611,27,8),
-            (365,628,367,628,30,1),(366,630,367,630,30,.55)]:
-        rows.append([point(mix(ax,bx,u),mix(ay,by,u),d+z*r) for u,z in
-                     [(0,.1),(.08,.55),(.18,.7),(.43,1),(.49,1),(.9,.42),
-                      (1,.14),(1,-.14),(.9,-.49),(.45,-1),(.09,-.48),(0,-.1)]])
-    loft('Talon_high',rows,'gold saffron',1,bands=lambda j,i:int(i in (0,5)))
-    # Swept outer silhouette, from the short high hook down to the lowest tip.
-    ornaments=[
-        [(307,611,-3,13,12),(326,615,0,20,16),(343,642,8,21,17),
-         (350,672,20,16,13),(347,703,41,9,8),(338,730,66,.8,.85)],
-        [(273,627,24,15,13),(296,655,26,24,19),(303,680,32,21,17),
-         (302,713,48,18,15),(296,742,67,10,9),(283,767,94,.85,.9)],
-        [(248,622,-17,10,12),(257,644,-18,18,14),(254,666,-12,14,11),
-         (247,686,-4,8,7),(235,704,8,.85,.8)]]
-    for i,controls in enumerate(ornaments):
+    for i,(u,p) in enumerate(rail):
+        a,b=rail[max(0,i-1)],rail[min(i+1,len(rail)-1)]
+        du,dp=b[0]-a[0],b[1]-a[1]
+        n=math.hypot(du,dp)
+        rows.append([point(*station(u-dp*x/n,p+du*x/n,10+z))
+             for x,z in [(-8,-9),(-5,-13),(5,-13),(8,-9),(8,9),(5,13),(-5,13),(-8,9)]])
+    loft('Guard',rows,'chrome alloy',1,bands=lambda j,i:int(i in (0,1,2)))
+    for i,controls in enumerate([
+        [(305,565,24,11,10),(326,563,24,17,13),(352,571,23,15,11),
+         (371,590,21,10,8),(381,613,16,.85,.8)],
+        [(323,617,24,15,11),(351,633,27,22,15),(365,657,33,20,13),
+         (365,688,43,14,10),(357,715,56,7,6),(341,742,75,.75,.8)],
+        [(292,647,24,15,11),(309,677,28,21,15),(313,706,37,19,13),
+         (306,734,52,13,10),(290,757,71,7,6),(273,771,86,.8,.8)],
+        [(241,647,24,10,9),(244,669,24,15,11),(240,692,25,12,9),
+         (228,710,30,7,6),(212,721,36,.8,.8)]]):
         feather('Talon_'+str(i),controls)
 
 
@@ -706,9 +719,6 @@ def thigh():
             (577,148,0,17,50),(606,154,0,16,47),(623,154,0,13,40),
             (631,155,0,11,31)],'gold amber',.79,20,1,lean=-.4,
            bands=[0,0,0,0,0,1])
-    cast=surface(flank)
-    paint_strip('Lower_tab',cast,[(655,133,155),(656,133,155),(664,134,155),
-                                  (666,134,155)],'gold',1.15,3)
     round_part('Knee',(124,693,1),(41,33,45),'purple',.75)
     drum('Knee_axis',(85,693,1),(163,693,1),29,'amethyst',4)
     drum('Knee_hub',(98,693,0),(150,693,0),34,'purple',4)
@@ -825,32 +835,35 @@ def back():
     for s in [-1,1]:
         box('Tab_'+str(s),(s*83,360,-90),(40,56,42),'gold',5)
         box('Support_'+str(s),(s*43,379,-105),(16,137,53),'alloy',5)
-        drum('Stud_'+str(s),(s*95,363,-107),(s*55,363,-107),17,'jade',3)
+        drum('Stud_'+str(s),(s*87,363,-94),(s*48,363,-94),11,'alloy',2)
     box('Spine',(0,415,-116),(70,98,54),'alloy',7)
-    box('Central_trim',(0,421,-146),(52,76,9),'graphite',3)
-    box('Spine_face',(0,421,-151),(45,69,5),'alloy',2)
-    for s in [-1,1]:
-        for y in (395,448):
-            drum('Back_rivet_'+str(s)+'_'+str(y),(s*17,y,-153),(s*17,y,-156),3,'graphite',.5,12)
+    box('Central_trim',(0,416,-145),(51,70,9),'graphite',3)
+    box('Spine_face',(0,416,-150),(45,65,5),'alloy',2)
     # Shallow contrasting circular faces close the bundle at the top.
     for j in range(7):
         x=0 if not j else 21*cos((j-1)*tau/6)
         d=-138+(0 if not j else 21*sin((j-1)*tau/6))
-        drum('Fluting_'+str(j),(x,BACK_TOP+2,d),(x,413,d),10.1,'graphite',1.3,24)
+        drum('Fluting_'+str(j),(x,BACK_TOP+2,d),(x,363,d),10.1,'graphite',1.3,24)
         drum('Ring_'+str(j),(x,BACK_TOP,d),(x,BACK_TOP+9,d),10.35,'alloy',.8,24)
         drum('Medallion_'+str(j),(x,BACK_TOP-.4,d),(x,BACK_TOP+1,d),7.6,'stripe',.3,24)
-    for i,v in enumerate((BACK_TOP+49,238,337)):
+    for i,v in enumerate((BACK_TOP+49,238,350)):
         drum('Clasp_'+str(i),(0,v,-138),(0,v+15,-138),34,'alloy',2.1,40)
-    box('Rear_coupling',(0,465,-126),(70,34,49),'graphite',4)
-    drum('Tail_joint',(0,456,-132),(0,475,-132),20,'amber',2.25)
+    # The lower housing narrows into a visible socket. The paint starts
+    # below the ring so the stem can no longer look glued to a flat box.
+    radial('Fairing',[(444,0,-125,35,25),(448,0,-126,35,26),
+           (461,0,-128,35,26),(470,0,-133,28,24),(477,0,-137,23,22),
+           (478,0,-137,22,21)],'alloy',.55,24,1)
+    drum('Tail_seat',(0,475,-136),(0,483,-138),19.8,'graphite',1.4)
+    round_part('Tail_joint',(0,481,-139),(15,15,15),'shadow',.88)
+    drum('Tail_collar',(0,486,-140),(0,495,-142),17,'alloy',1.2)
 
 
 def tail():
     # Two joined cubic arcs. The weight drops from the mount before the
     # lighter end sweeps sideways, then curls up away from the hind leg.
     knots = [Vector(p) for p in [
-        (0,462,-130),(0,562,-146),(65,588,-180),(95,679,-208),
-        (125,770,-236),(236,881,-288),(305,794,-343)]]
+        (0,490,-141),(0,574,-157),(64,603,-181),(95,683,-211),
+        (126,763,-241),(237,878,-288),(301,794,-332)]]
     path = [knots[0]]
     for start in (0,3):
         a,b,c,d = knots[start:start+4]
@@ -890,7 +903,7 @@ def tail():
 def lower():
     group('Pack',(0,355,-84),'Thorax')
     back()
-    group('Tail',(0,463,-131),'Pack')
+    group('Tail',(0,481,-139),'Pack')
     tail()
     group('L_Thigh',(85,568,0),'Hips')
     thigh()
@@ -910,7 +923,7 @@ def check_and_export(s):
     print('Evaluated',len(report),'parts, faults:',len(errors),flush=True)
     for bad in errors:
         if '_R_' not in bad['name']: print(bad,flush=True)
-    data=dict(revision='Humanoid H6.1',visual_approval=False,meshes=len(report),
+    data=dict(revision='Humanoid H6.2',visual_approval=False,meshes=len(report),
               triangles=sum(item['triangles'] for item in report),
               groups=len(GROUPS),audit=report,center=[0,CENTER.z,0],angles=VIEWS,
               span=SPAN,reference=REF,head='assets/blender/menghu-head-h6.blend')
@@ -934,7 +947,7 @@ def check_and_export(s):
     s.camera=h6.cameras['three_quarter']
     s.render.filepath='//../../docs/model-review/humanoid-h6/renders/three_quarter.png'
     s['Reference']=REF
-    s['Revision']='Humanoid H6.1'
+    s['Revision']='Humanoid H6.2'
     for screen in bpy.data.screens:
         for area in screen.areas:
             if area.type=='VIEW_3D':
@@ -982,20 +995,27 @@ def stage():
     for node in s.world.node_tree.nodes:
         if node.type=='MIX_RGB':
             node.inputs[1].default_value=(.135,.144,.173,1)
-    s.name='猛虎王 | 人形 H6.1'
+    s.name='猛虎王 | 人形 H6.2'
     for o in s.objects:
         if o.type=='LIGHT':
             o.location=CENTER+(o.location-CENTER)*4.2
-            o.data.energy*=4.2**2
-            o.data.size*=4.2
-            o.data.size_y*=4.2
+            # Animation frames have small bright highlights on orange plates,
+            # softer purple paint and comparatively matte shoulder shells.
+            key=o.name=='Key'
+            o.data.energy*=4.2**2*(1.18 if key else .45 if 'strip' in o.name or o.name=='Softbox' else .86)
+            o.data.size*=4.2*(.48 if key else .82)
+            o.data.size_y*=4.2*(.46 if key else .68)
         elif o.type=='CAMERA':
             o.location=CENTER+(o.location-CENTER)*3.2
             o.data.ortho_scale=SPAN
     close=h6.cameras['bust']
     close.data.ortho_scale=5.45
     close.location+=point(0,345,25)-CENTER
-    s.cycles.samples=4 if DRAFT else 12
+    for name,target,height in [('hand',(284,600,25),3.8),('mount',(0,458,-127),3.15)]:
+        detail=h6.cameras[name]
+        detail.data.ortho_scale=height
+        detail.location+=point(*target)-CENTER
+    s.cycles.samples=4 if DRAFT else 10
     s.cycles.adaptive_threshold=.052
     s.cycles.max_bounces=4
     s.render.resolution_x=792 if DRAFT else 1320

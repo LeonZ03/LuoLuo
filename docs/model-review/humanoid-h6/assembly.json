@@ -1,14 +1,14 @@
 {
-  "meshes": 300,
-  "triangles": 664272,
+  "meshes": 295,
+  "triangles": 658624,
   "bounds": [
     [
-      -3.8130359649658203,
-      3.8130359649658203
+      -3.81528902053833,
+      3.81528902053833
     ],
     [
       -1.592746376991272,
-      3.5100009441375732
+      3.412348747253418
     ],
     [
       0.0,
@@ -22,6 +22,9 @@
   ],
   "head_depth": 0.12,
   "tail_clear_of_limbs": true,
+  "tail_seated": true,
+  "grip_fingers": 3,
+  "talons_per_side": 4,
   "grounded_pads": 8,
   "detached_parts": []
 }
