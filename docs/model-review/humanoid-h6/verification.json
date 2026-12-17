@@ -1,0 +1,26 @@
+{
+  "meshes": 300,
+  "triangles": 664272,
+  "materials": 30,
+  "glb_bytes": 11917840,
+  "passed": true,
+  "checks": [
+    "closed parts",
+    "offline GLB parity",
+    "desktop",
+    "mobile",
+    "six views",
+    "shading",
+    "overlay",
+    "zoom",
+    "orbit",
+    "H6.1 head assembly",
+    "arm and leg pivots",
+    "bottom view",
+    "detail views",
+    "isolated mantle",
+    "Blender control quads",
+    "tail clearance"
+  ],
+  "groups": 22
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>猛虎王 · 人形全身 H6.1</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="figure">
+  <header>
+    <div class="name"><h1>猛虎王</h1><span>人形全身</span><small>H6.1</small></div>
+    <nav aria-label="下载模型">
+      <a href="./models/humanoid.glb" download="menghu-humanoid-h6.glb">下载 GLB</a>
+      <a href="./menghu-humanoid-h6.blend" download>Blender 源文件</a>
+    </nav>
+  </header>
+  <main>
+    <div class="bar">
+      <div class="group" role="group" aria-label="材质">
+        <button data-mode="paint" aria-pressed="true">原色</button>
+        <button data-mode="clay" aria-pressed="false">灰模</button>
+        <button data-mode="wire" aria-pressed="false">线框</button>
+      </div>
+      <div class="group details" role="group" aria-label="查看部位">
+        <button data-focus="full" aria-pressed="true">全身</button>
+        <button data-focus="head">头雕</button>
+        <button data-focus="shoulder" data-angle="three_quarter" title="单独查看绿色肩甲和四边形布线">肩甲</button>
+        <button data-focus="chest" data-angle="bust">胸甲</button>
+        <button data-focus="hand" data-angle="three_quarter">手部</button>
+        <button data-focus="legs">腿足</button>
+      </div>
+      <div class="compare">
+        <input id="opacity" type="range" min="0" max="100" value="48" aria-label="定稿不透明度" hidden>
+        <button id="compare" aria-pressed="false">正面叠图</button>
+      </div>
+    </div>
+    <section id="stage" aria-label="拖动旋转整机，右键平移，滚动或双指缩放">
+      <img id="preview" src="./front.png" alt="猛虎王人形全身正面渲染">
+      <canvas id="overlay" width="1000" height="1048" hidden aria-hidden="true"></canvas>
+    </section>
+    <div class="bar lower">
+      <p id="status" role="status">正在载入模型…</p>
+      <div class="group poses" role="group" aria-label="视角">
+        <button data-view="front" aria-pressed="true">正面</button>
+        <button data-view="three_quarter">斜侧</button>
+        <button data-view="side">侧面</button>
+        <button data-view="back">背面</button>
+        <button data-view="top">俯视</button>
+        <button data-view="low">仰视</button>
+        <button data-view="bottom">底面</button>
+      </div>
+      <div class="group zoom">
+        <button id="out" aria-label="缩小">−</button>
+        <button id="reset">复位</button>
+        <button id="in" aria-label="放大">＋</button>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <a href="../head-h6/index.html">查看独立头雕</a>
+    <a href="./reference.png" target="_blank" rel="noopener">查看人形设定图 ↗</a>
+  </footer>
+  <script src="./viewer.js"></script>
+</body>
+</html>

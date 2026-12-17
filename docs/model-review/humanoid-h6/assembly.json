@@ -1,0 +1,27 @@
+{
+  "meshes": 300,
+  "triangles": 664272,
+  "bounds": [
+    [
+      -3.8130359649658203,
+      3.8130359649658203
+    ],
+    [
+      -1.592746376991272,
+      3.5100009441375732
+    ],
+    [
+      0.0,
+      10.173050880432129
+    ]
+  ],
+  "mantle_quads_per_side": 1082,
+  "cavity_roofs": [
+    8.3346,
+    8.3346
+  ],
+  "head_depth": 0.12,
+  "tail_clear_of_limbs": true,
+  "grounded_pads": 8,
+  "detached_parts": []
+}

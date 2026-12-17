@@ -1,0 +1,2759 @@
+{
+  "revision": "Humanoid H6.1",
+  "visual_approval": false,
+  "meshes": 300,
+  "triangles": 664272,
+  "groups": 22,
+  "audit": [
+    {
+      "name": "MH6_Hips_Diaphragm",
+      "controls": 140,
+      "triangles": 1040,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 1.3147234
+    },
+    {
+      "name": "MH6_Hips_Waist_seal",
+      "controls": 96,
+      "triangles": 672,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1428507
+    },
+    {
+      "name": "MH6_Hips_Pelvic_shell",
+      "controls": 240,
+      "triangles": 1824,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 1.5439052
+    },
+    {
+      "name": "MH6_Hips_Abdominal_panel",
+      "controls": 90,
+      "triangles": 704,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0055042
+    },
+    {
+      "name": "MH6_Hips_Buckle",
+      "controls": 90,
+      "triangles": 704,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0039691
+    },
+    {
+      "name": "MH6_Hips_Belt_reveal_-1",
+      "controls": 120,
+      "triangles": 944,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0002807
+    },
+    {
+      "name": "MH6_Hips_Belt_reveal_1",
+      "controls": 120,
+      "triangles": 944,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0002807
+    },
+    {
+      "name": "MH6_Hips_Catch_0",
+      "controls": 72,
+      "triangles": 560,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0003015
+    },
+    {
+      "name": "MH6_Hips_Catch_1",
+      "controls": 72,
+      "triangles": 560,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0003022
+    },
+    {
+      "name": "MH6_Thorax_Apron",
+      "controls": 638,
+      "triangles": 20064,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 4.3852272
+    },
+    {
+      "name": "MH6_Thorax_Carapace",
+      "controls": 448,
+      "triangles": 13824,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 5.8806862
+    },
+    {
+      "name": "MH6_Thorax_Collar",
+      "controls": 120,
+      "triangles": 864,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1774317
+    },
+    {
+      "name": "MH6_Thorax_Throat",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0934772
+    },
+    {
+      "name": "MH6_Thorax_Collar_inset_-1",
+      "controls": 108,
+      "triangles": 848,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0009242
+    },
+    {
+      "name": "MH6_Thorax_Side_fold_-1",
+      "controls": 162,
+      "triangles": 1280,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000784
+    },
+    {
+      "name": "MH6_Thorax_Collar_inset_1",
+      "controls": 108,
+      "triangles": 848,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0009242
+    },
+    {
+      "name": "MH6_Thorax_Side_fold_1",
+      "controls": 162,
+      "triangles": 1280,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000784
+    },
+    {
+      "name": "MH6_Thorax_Sternum",
+      "controls": 126,
+      "triangles": 992,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0077751
+    },
+    {
+      "name": "MH6_Thorax_Violet_valance_0",
+      "controls": 72,
+      "triangles": 560,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0005379
+    },
+    {
+      "name": "MH6_Thorax_Violet_valance_1",
+      "controls": 72,
+      "triangles": 560,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0006652
+    },
+    {
+      "name": "MH6_Thorax_Violet_valance_2",
+      "controls": 72,
+      "triangles": 560,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0008392
+    },
+    {
+      "name": "MH6_Thorax_Crest_mask",
+      "controls": 28,
+      "triangles": 540,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0087701
+    },
+    {
+      "name": "MH6_Thorax_Crest_mantle",
+      "controls": 36,
+      "triangles": 764,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0042127
+    },
+    {
+      "name": "MH6_Thorax_Crest_chin",
+      "controls": 28,
+      "triangles": 604,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0031916
+    },
+    {
+      "name": "MH6_Thorax_Crest_inset_-1_0",
+      "controls": 8,
+      "triangles": 156,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0001022
+    },
+    {
+      "name": "MH6_Thorax_Crest_inset_-1_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 7.92e-05
+    },
+    {
+      "name": "MH6_Thorax_Crest_inset_-1_2",
+      "controls": 10,
+      "triangles": 236,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 8.18e-05
+    },
+    {
+      "name": "MH6_Thorax_Crest_inset_1_0",
+      "controls": 8,
+      "triangles": 156,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0001022
+    },
+    {
+      "name": "MH6_Thorax_Crest_inset_1_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 7.92e-05
+    },
+    {
+      "name": "MH6_Thorax_Crest_inset_1_2",
+      "controls": 10,
+      "triangles": 236,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 8.18e-05
+    },
+    {
+      "name": "MHW_H6_Silver_bridge",
+      "controls": 680,
+      "triangles": 21696,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0210974
+    },
+    {
+      "name": "MHW_H6_Scalloped_mask",
+      "controls": 1658,
+      "triangles": 52992,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0372128
+    },
+    {
+      "name": "MHW_H6_R_Pivot",
+      "controls": 720,
+      "triangles": 5600,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0273092
+    },
+    {
+      "name": "MHW_H6_R_Orbital_frame",
+      "controls": 336,
+      "triangles": 10688,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0365009
+    },
+    {
+      "name": "MHW_H6_R_Optic",
+      "controls": 256,
+      "triangles": 7936,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0167499
+    },
+    {
+      "name": "MHW_H6_R_Mark_3",
+      "controls": 81,
+      "triangles": 1152,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 8.27e-05
+    },
+    {
+      "name": "MHW_H6_R_Mark_2",
+      "controls": 81,
+      "triangles": 1152,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000204
+    },
+    {
+      "name": "MHW_H6_R_Mark_1",
+      "controls": 81,
+      "triangles": 1152,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0001495
+    },
+    {
+      "name": "MHW_H6_R_Guard",
+      "controls": 424,
+      "triangles": 13504,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0642704
+    },
+    {
+      "name": "MHW_H6_L_Pivot",
+      "controls": 720,
+      "triangles": 5600,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0273092
+    },
+    {
+      "name": "MHW_H6_L_Orbital_frame",
+      "controls": 336,
+      "triangles": 10688,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0365009
+    },
+    {
+      "name": "MHW_H6_L_Optic",
+      "controls": 256,
+      "triangles": 7936,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0167499
+    },
+    {
+      "name": "MHW_H6_L_Mark_3",
+      "controls": 81,
+      "triangles": 1152,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 8.27e-05
+    },
+    {
+      "name": "MHW_H6_L_Mark_2",
+      "controls": 81,
+      "triangles": 1152,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000204
+    },
+    {
+      "name": "MHW_H6_L_Mark_1",
+      "controls": 81,
+      "triangles": 1152,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0001495
+    },
+    {
+      "name": "MHW_H6_L_Guard",
+      "controls": 424,
+      "triangles": 13504,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0642704
+    },
+    {
+      "name": "MHW_H6_Inner_casting",
+      "controls": 576,
+      "triangles": 4416,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 3.3202968
+    },
+    {
+      "name": "MHW_H6_Head_socket",
+      "controls": 864,
+      "triangles": 6720,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.4043602
+    },
+    {
+      "name": "MHW_H6_Graphite_visor",
+      "controls": 490,
+      "triangles": 15616,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1066273
+    },
+    {
+      "name": "MHW_H6_Crown",
+      "controls": 1146,
+      "triangles": 36608,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.7249785
+    },
+    {
+      "name": "MHW_H6_Chin_return",
+      "controls": 560,
+      "triangles": 4320,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.3273474
+    },
+    {
+      "name": "MH6_L_Rib_Flank_mark_0",
+      "controls": 170,
+      "triangles": 1344,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0020993
+    },
+    {
+      "name": "MH6_L_Rib_Flank_mark_1",
+      "controls": 170,
+      "triangles": 1344,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.002276
+    },
+    {
+      "name": "MH6_L_Rib_Press_line_0",
+      "controls": 104,
+      "triangles": 816,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 7.98e-05
+    },
+    {
+      "name": "MH6_L_Rib_Press_line_1",
+      "controls": 104,
+      "triangles": 816,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 9.7e-05
+    },
+    {
+      "name": "MH6_L_Rib_Press_line_2",
+      "controls": 104,
+      "triangles": 816,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 8.38e-05
+    },
+    {
+      "name": "MH6_L_Rib_Rim_detail_0",
+      "controls": 90,
+      "triangles": 704,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0010426
+    },
+    {
+      "name": "MH6_L_Rib_Rim_detail_1",
+      "controls": 90,
+      "triangles": 704,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0013065
+    },
+    {
+      "name": "MH6_L_Rib_Rim_detail_2",
+      "controls": 90,
+      "triangles": 704,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0032739
+    },
+    {
+      "name": "MH6_L_Rib_Rim_detail_3",
+      "controls": 90,
+      "triangles": 704,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0021091
+    },
+    {
+      "name": "MH6_L_Shoulder_Mantle",
+      "controls": 1084,
+      "triangles": 34624,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.8075327
+    },
+    {
+      "name": "MH6_L_Shoulder_Axle_cover",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.6898767
+    },
+    {
+      "name": "MH6_L_Shoulder_Axle",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.2841239
+    },
+    {
+      "name": "MH6_L_Shoulder_Plume_high",
+      "controls": 324,
+      "triangles": 2448,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.3592239
+    },
+    {
+      "name": "MH6_L_Shoulder_Plume_inner",
+      "controls": 288,
+      "triangles": 2160,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1284704
+    },
+    {
+      "name": "MH6_L_Shoulder_Plume_outer",
+      "controls": 288,
+      "triangles": 2160,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1780902
+    },
+    {
+      "name": "MH6_L_Arm_Bicep",
+      "controls": 308,
+      "triangles": 2352,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.4352994
+    },
+    {
+      "name": "MH6_L_Arm_Elbow",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.158069
+    },
+    {
+      "name": "MH6_L_Arm_Elbow_seat",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1023581
+    },
+    {
+      "name": "MH6_L_Arm_Elbow_axis",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0186248
+    },
+    {
+      "name": "MH6_L_Arm_Elbow_band",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0103777
+    },
+    {
+      "name": "MH6_L_Forearm_Bracer",
+      "controls": 216,
+      "triangles": 1632,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.9569286
+    },
+    {
+      "name": "MH6_L_Forearm_Elbow_cap",
+      "controls": 140,
+      "triangles": 1040,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1231239
+    },
+    {
+      "name": "MH6_L_Forearm_Cuff",
+      "controls": 216,
+      "triangles": 1632,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.5544651
+    },
+    {
+      "name": "MH6_L_Forearm_Bracer_stripe_0",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0026218
+    },
+    {
+      "name": "MH6_L_Forearm_Bracer_stripe_1",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0024204
+    },
+    {
+      "name": "MH6_L_Forearm_Bracer_stripe_2",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0016819
+    },
+    {
+      "name": "MH6_L_Forearm_Wrist",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.191807
+    },
+    {
+      "name": "MH6_L_Forearm_Violet_spur",
+      "controls": 108,
+      "triangles": 792,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0606019
+    },
+    {
+      "name": "MH6_L_Forearm_Cuff_link_-1",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0093123
+    },
+    {
+      "name": "MH6_L_Forearm_Cuff_gem_-1",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0124581
+    },
+    {
+      "name": "MH6_L_Forearm_Cuff_pivot_-1",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0060429
+    },
+    {
+      "name": "MH6_L_Forearm_Cuff_link_1",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0093123
+    },
+    {
+      "name": "MH6_L_Forearm_Cuff_gem_1",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0124581
+    },
+    {
+      "name": "MH6_L_Forearm_Cuff_pivot_1",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0060429
+    },
+    {
+      "name": "MH6_L_Hand_Palm",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.324003
+    },
+    {
+      "name": "MH6_L_Hand_Metacarpal",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1808106
+    },
+    {
+      "name": "MH6_L_Hand_Knuckle_0",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0134418
+    },
+    {
+      "name": "MH6_L_Hand_Grip_0",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0070672
+    },
+    {
+      "name": "MH6_L_Hand_Fold_0",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005997
+    },
+    {
+      "name": "MH6_L_Hand_Knuckle_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0134418
+    },
+    {
+      "name": "MH6_L_Hand_Grip_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0070672
+    },
+    {
+      "name": "MH6_L_Hand_Fold_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005997
+    },
+    {
+      "name": "MH6_L_Hand_Knuckle_2",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0134418
+    },
+    {
+      "name": "MH6_L_Hand_Grip_2",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0070672
+    },
+    {
+      "name": "MH6_L_Hand_Fold_2",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005997
+    },
+    {
+      "name": "MH6_L_Hand_Knuckle_3",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0134418
+    },
+    {
+      "name": "MH6_L_Hand_Grip_3",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0070672
+    },
+    {
+      "name": "MH6_L_Hand_Fold_3",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005997
+    },
+    {
+      "name": "MH6_L_Hand_Thumb_base",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0249939
+    },
+    {
+      "name": "MH6_L_Hand_Thumb_tip",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0149018
+    },
+    {
+      "name": "MH6_L_Hand_Thumb_joint",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.008535
+    },
+    {
+      "name": "MH6_L_Hand_Guard_arc_-1",
+      "controls": 216,
+      "triangles": 1696,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0460176
+    },
+    {
+      "name": "MH6_L_Hand_Guard_arc_1",
+      "controls": 216,
+      "triangles": 1696,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0460176
+    },
+    {
+      "name": "MH6_L_Hand_Arc_bridge_0",
+      "controls": 40,
+      "triangles": 316,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0241605
+    },
+    {
+      "name": "MH6_L_Hand_Arc_bridge_1",
+      "controls": 40,
+      "triangles": 316,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0241605
+    },
+    {
+      "name": "MH6_L_Hand_Arc_bridge_2",
+      "controls": 40,
+      "triangles": 316,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0241605
+    },
+    {
+      "name": "MH6_L_Hand_Talon_high",
+      "controls": 96,
+      "triangles": 720,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0579081
+    },
+    {
+      "name": "MH6_L_Hand_Talon_0",
+      "controls": 96,
+      "triangles": 720,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.061298
+    },
+    {
+      "name": "MH6_L_Hand_Talon_1",
+      "controls": 96,
+      "triangles": 720,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.084277
+    },
+    {
+      "name": "MH6_L_Hand_Talon_2",
+      "controls": 84,
+      "triangles": 624,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0245144
+    },
+    {
+      "name": "MH6_Pack_Dorsal_plate",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.7023198
+    },
+    {
+      "name": "MH6_Pack_Tab_-1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0908429
+    },
+    {
+      "name": "MH6_Pack_Support_-1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1112388
+    },
+    {
+      "name": "MH6_Pack_Stud_-1",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0356248
+    },
+    {
+      "name": "MH6_Pack_Tab_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0908429
+    },
+    {
+      "name": "MH6_Pack_Support_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1112388
+    },
+    {
+      "name": "MH6_Pack_Stud_1",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0356248
+    },
+    {
+      "name": "MH6_Pack_Spine",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.3601461
+    },
+    {
+      "name": "MH6_Pack_Central_trim",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0343809
+    },
+    {
+      "name": "MH6_Pack_Spine_face",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0150626
+    },
+    {
+      "name": "MH6_Pack_Back_rivet_-1_395",
+      "controls": 24,
+      "triangles": 572,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 7.77e-05
+    },
+    {
+      "name": "MH6_Pack_Back_rivet_-1_448",
+      "controls": 24,
+      "triangles": 572,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 7.77e-05
+    },
+    {
+      "name": "MH6_Pack_Back_rivet_1_395",
+      "controls": 24,
+      "triangles": 572,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 7.77e-05
+    },
+    {
+      "name": "MH6_Pack_Back_rivet_1_448",
+      "controls": 24,
+      "triangles": 572,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 7.77e-05
+    },
+    {
+      "name": "MH6_Pack_Fluting_0",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0972137
+    },
+    {
+      "name": "MH6_Pack_Ring_0",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.002974
+    },
+    {
+      "name": "MH6_Pack_Medallion_0",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000249
+    },
+    {
+      "name": "MH6_Pack_Fluting_1",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0972137
+    },
+    {
+      "name": "MH6_Pack_Ring_1",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.002974
+    },
+    {
+      "name": "MH6_Pack_Medallion_1",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000249
+    },
+    {
+      "name": "MH6_Pack_Fluting_2",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0972137
+    },
+    {
+      "name": "MH6_Pack_Ring_2",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.002974
+    },
+    {
+      "name": "MH6_Pack_Medallion_2",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000249
+    },
+    {
+      "name": "MH6_Pack_Fluting_3",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0972137
+    },
+    {
+      "name": "MH6_Pack_Ring_3",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.002974
+    },
+    {
+      "name": "MH6_Pack_Medallion_3",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000249
+    },
+    {
+      "name": "MH6_Pack_Fluting_4",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0972137
+    },
+    {
+      "name": "MH6_Pack_Ring_4",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.002974
+    },
+    {
+      "name": "MH6_Pack_Medallion_4",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000249
+    },
+    {
+      "name": "MH6_Pack_Fluting_5",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0972137
+    },
+    {
+      "name": "MH6_Pack_Ring_5",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.002974
+    },
+    {
+      "name": "MH6_Pack_Medallion_5",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000249
+    },
+    {
+      "name": "MH6_Pack_Fluting_6",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0972137
+    },
+    {
+      "name": "MH6_Pack_Ring_6",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.002974
+    },
+    {
+      "name": "MH6_Pack_Medallion_6",
+      "controls": 48,
+      "triangles": 380,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000249
+    },
+    {
+      "name": "MH6_Pack_Clasp_0",
+      "controls": 80,
+      "triangles": 636,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0537882
+    },
+    {
+      "name": "MH6_Pack_Clasp_1",
+      "controls": 80,
+      "triangles": 636,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0537881
+    },
+    {
+      "name": "MH6_Pack_Clasp_2",
+      "controls": 80,
+      "triangles": 636,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0537881
+    },
+    {
+      "name": "MH6_Pack_Rear_coupling",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.114281
+    },
+    {
+      "name": "MH6_Pack_Tail_joint",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0234142
+    },
+    {
+      "name": "MH6_Tail_Tail",
+      "controls": 800,
+      "triangles": 25280,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.2692907
+    },
+    {
+      "name": "MH6_L_Thigh_Hip_journal",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.4941502
+    },
+    {
+      "name": "MH6_L_Thigh_Hip_cap",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0295204
+    },
+    {
+      "name": "MH6_L_Thigh_Hip_joint",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.4598377
+    },
+    {
+      "name": "MH6_L_Thigh_Haunch",
+      "controls": 308,
+      "triangles": 9408,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 1.6721391
+    },
+    {
+      "name": "MH6_L_Thigh_Hip_flare",
+      "controls": 140,
+      "triangles": 1040,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.2103087
+    },
+    {
+      "name": "MH6_L_Thigh_Lower_tab",
+      "controls": 72,
+      "triangles": 560,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0006704
+    },
+    {
+      "name": "MH6_L_Thigh_Knee",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.3060457
+    },
+    {
+      "name": "MH6_L_Thigh_Knee_axis",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.2033544
+    },
+    {
+      "name": "MH6_L_Thigh_Knee_hub",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1859792
+    },
+    {
+      "name": "MH6_L_Thigh_Rear_patella",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0490128
+    },
+    {
+      "name": "MH6_L_Shin_Greave",
+      "controls": 512,
+      "triangles": 15872,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 3.0676062
+    },
+    {
+      "name": "MH6_L_Shin_Tiger_1_0",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0049434
+    },
+    {
+      "name": "MH6_L_Shin_Tiger_1_1",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0066454
+    },
+    {
+      "name": "MH6_L_Shin_Tiger_1_2",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0059717
+    },
+    {
+      "name": "MH6_L_Shin_Tiger_-1_0",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0037245
+    },
+    {
+      "name": "MH6_L_Shin_Tiger_-1_1",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0044977
+    },
+    {
+      "name": "MH6_L_Shin_Tiger_-1_2",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0061657
+    },
+    {
+      "name": "MH6_L_Shin_Knee_skirt",
+      "controls": 140,
+      "triangles": 1040,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1285876
+    },
+    {
+      "name": "MH6_L_Shin_Knee_spat",
+      "controls": 100,
+      "triangles": 720,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0672741
+    },
+    {
+      "name": "MH6_L_Shin_Upper_panel",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0764328
+    },
+    {
+      "name": "MH6_L_Shin_Recess",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1187898
+    },
+    {
+      "name": "MH6_L_Shin_Inset",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1130597
+    },
+    {
+      "name": "MH6_L_Shin_Jade_panel",
+      "controls": 32,
+      "triangles": 700,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0759163
+    },
+    {
+      "name": "MH6_L_Shin_Heel_hinge",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.076256
+    },
+    {
+      "name": "MH6_L_Shin_Ankle",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 1.0220731
+    },
+    {
+      "name": "MH6_L_Shin_Ankle_trim",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.229307
+    },
+    {
+      "name": "MH6_L_Foot_Paw",
+      "controls": 504,
+      "triangles": 15552,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 3.812339
+    },
+    {
+      "name": "MH6_L_Foot_Heel",
+      "controls": 140,
+      "triangles": 1040,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.9645405
+    },
+    {
+      "name": "MH6_L_Foot_Heel_block",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1419198
+    },
+    {
+      "name": "MH6_L_Foot_Pad_0_rim",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0118349
+    },
+    {
+      "name": "MH6_L_Foot_Pad_0_ring",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0103683
+    },
+    {
+      "name": "MH6_L_Foot_Pad_0_pad",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0068263
+    },
+    {
+      "name": "MH6_L_Foot_Pad_1_rim",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0090577
+    },
+    {
+      "name": "MH6_L_Foot_Pad_1_ring",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0079352
+    },
+    {
+      "name": "MH6_L_Foot_Pad_1_pad",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005224
+    },
+    {
+      "name": "MH6_L_Foot_Pad_2_rim",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0090577
+    },
+    {
+      "name": "MH6_L_Foot_Pad_2_ring",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0079352
+    },
+    {
+      "name": "MH6_L_Foot_Pad_2_pad",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005224
+    },
+    {
+      "name": "MH6_L_Foot_Pad_3_rim",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0149829
+    },
+    {
+      "name": "MH6_L_Foot_Pad_3_ring",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0131263
+    },
+    {
+      "name": "MH6_L_Foot_Pad_3_pad",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0086426
+    },
+    {
+      "name": "MH6_L_Foot_Tread",
+      "controls": 16,
+      "triangles": 316,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0722048
+    },
+    {
+      "name": "MH6_L_Foot_Tread_inlay",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0221581
+    },
+    {
+      "name": "MH6_L_Foot_Heel_inlay",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0150239
+    },
+    {
+      "name": "MH6_R_Rib_Flank_mark_0",
+      "controls": 170,
+      "triangles": 1344,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0020993
+    },
+    {
+      "name": "MH6_R_Rib_Flank_mark_1",
+      "controls": 170,
+      "triangles": 1344,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.002276
+    },
+    {
+      "name": "MH6_R_Rib_Press_line_0",
+      "controls": 104,
+      "triangles": 816,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 7.98e-05
+    },
+    {
+      "name": "MH6_R_Rib_Press_line_1",
+      "controls": 104,
+      "triangles": 816,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 9.7e-05
+    },
+    {
+      "name": "MH6_R_Rib_Press_line_2",
+      "controls": 104,
+      "triangles": 816,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 8.38e-05
+    },
+    {
+      "name": "MH6_R_Rib_Rim_detail_0",
+      "controls": 90,
+      "triangles": 704,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0010426
+    },
+    {
+      "name": "MH6_R_Rib_Rim_detail_1",
+      "controls": 90,
+      "triangles": 704,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0013065
+    },
+    {
+      "name": "MH6_R_Rib_Rim_detail_2",
+      "controls": 90,
+      "triangles": 704,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0032739
+    },
+    {
+      "name": "MH6_R_Rib_Rim_detail_3",
+      "controls": 90,
+      "triangles": 704,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0021091
+    },
+    {
+      "name": "MH6_R_Shoulder_Axle",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.2841239
+    },
+    {
+      "name": "MH6_R_Shoulder_Axle_cover",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.6898766
+    },
+    {
+      "name": "MH6_R_Shoulder_Mantle",
+      "controls": 1084,
+      "triangles": 34624,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.8075327
+    },
+    {
+      "name": "MH6_R_Shoulder_Plume_high",
+      "controls": 324,
+      "triangles": 2448,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.3592238
+    },
+    {
+      "name": "MH6_R_Shoulder_Plume_inner",
+      "controls": 288,
+      "triangles": 2160,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1284704
+    },
+    {
+      "name": "MH6_R_Shoulder_Plume_outer",
+      "controls": 288,
+      "triangles": 2160,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1780902
+    },
+    {
+      "name": "MH6_R_Arm_Bicep",
+      "controls": 308,
+      "triangles": 2352,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.4352994
+    },
+    {
+      "name": "MH6_R_Arm_Elbow",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.158069
+    },
+    {
+      "name": "MH6_R_Arm_Elbow_axis",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0186248
+    },
+    {
+      "name": "MH6_R_Arm_Elbow_band",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0103777
+    },
+    {
+      "name": "MH6_R_Arm_Elbow_seat",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.102358
+    },
+    {
+      "name": "MH6_R_Forearm_Bracer",
+      "controls": 216,
+      "triangles": 1632,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.9569285
+    },
+    {
+      "name": "MH6_R_Forearm_Bracer_stripe_0",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0026218
+    },
+    {
+      "name": "MH6_R_Forearm_Bracer_stripe_1",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0024204
+    },
+    {
+      "name": "MH6_R_Forearm_Bracer_stripe_2",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0016819
+    },
+    {
+      "name": "MH6_R_Forearm_Cuff",
+      "controls": 216,
+      "triangles": 1632,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.5544651
+    },
+    {
+      "name": "MH6_R_Forearm_Cuff_gem_-1",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0124581
+    },
+    {
+      "name": "MH6_R_Forearm_Cuff_gem_1",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0124581
+    },
+    {
+      "name": "MH6_R_Forearm_Cuff_link_-1",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0093123
+    },
+    {
+      "name": "MH6_R_Forearm_Cuff_link_1",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0093123
+    },
+    {
+      "name": "MH6_R_Forearm_Cuff_pivot_-1",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0060429
+    },
+    {
+      "name": "MH6_R_Forearm_Cuff_pivot_1",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0060429
+    },
+    {
+      "name": "MH6_R_Forearm_Elbow_cap",
+      "controls": 140,
+      "triangles": 1040,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1231239
+    },
+    {
+      "name": "MH6_R_Forearm_Violet_spur",
+      "controls": 108,
+      "triangles": 792,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0606019
+    },
+    {
+      "name": "MH6_R_Forearm_Wrist",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.191807
+    },
+    {
+      "name": "MH6_R_Hand_Arc_bridge_0",
+      "controls": 40,
+      "triangles": 316,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0241605
+    },
+    {
+      "name": "MH6_R_Hand_Arc_bridge_1",
+      "controls": 40,
+      "triangles": 316,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0241605
+    },
+    {
+      "name": "MH6_R_Hand_Arc_bridge_2",
+      "controls": 40,
+      "triangles": 316,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0241605
+    },
+    {
+      "name": "MH6_R_Hand_Fold_0",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005997
+    },
+    {
+      "name": "MH6_R_Hand_Fold_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005997
+    },
+    {
+      "name": "MH6_R_Hand_Fold_2",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005997
+    },
+    {
+      "name": "MH6_R_Hand_Fold_3",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005997
+    },
+    {
+      "name": "MH6_R_Hand_Grip_0",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0070672
+    },
+    {
+      "name": "MH6_R_Hand_Grip_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0070672
+    },
+    {
+      "name": "MH6_R_Hand_Grip_2",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0070672
+    },
+    {
+      "name": "MH6_R_Hand_Grip_3",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0070672
+    },
+    {
+      "name": "MH6_R_Hand_Guard_arc_-1",
+      "controls": 216,
+      "triangles": 1696,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0460176
+    },
+    {
+      "name": "MH6_R_Hand_Guard_arc_1",
+      "controls": 216,
+      "triangles": 1696,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0460176
+    },
+    {
+      "name": "MH6_R_Hand_Knuckle_0",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0134418
+    },
+    {
+      "name": "MH6_R_Hand_Knuckle_1",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0134418
+    },
+    {
+      "name": "MH6_R_Hand_Knuckle_2",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0134418
+    },
+    {
+      "name": "MH6_R_Hand_Knuckle_3",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0134418
+    },
+    {
+      "name": "MH6_R_Hand_Metacarpal",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1808106
+    },
+    {
+      "name": "MH6_R_Hand_Palm",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.324003
+    },
+    {
+      "name": "MH6_R_Hand_Talon_0",
+      "controls": 96,
+      "triangles": 720,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.061298
+    },
+    {
+      "name": "MH6_R_Hand_Talon_1",
+      "controls": 96,
+      "triangles": 720,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.084277
+    },
+    {
+      "name": "MH6_R_Hand_Talon_2",
+      "controls": 84,
+      "triangles": 624,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0245144
+    },
+    {
+      "name": "MH6_R_Hand_Talon_high",
+      "controls": 96,
+      "triangles": 720,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0579081
+    },
+    {
+      "name": "MH6_R_Hand_Thumb_base",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0249939
+    },
+    {
+      "name": "MH6_R_Hand_Thumb_joint",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.008535
+    },
+    {
+      "name": "MH6_R_Hand_Thumb_tip",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0149018
+    },
+    {
+      "name": "MH6_R_Thigh_Haunch",
+      "controls": 308,
+      "triangles": 9408,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 1.672139
+    },
+    {
+      "name": "MH6_R_Thigh_Hip_cap",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0295204
+    },
+    {
+      "name": "MH6_R_Thigh_Hip_flare",
+      "controls": 140,
+      "triangles": 1040,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.2103087
+    },
+    {
+      "name": "MH6_R_Thigh_Hip_joint",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.4598377
+    },
+    {
+      "name": "MH6_R_Thigh_Hip_journal",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.4941502
+    },
+    {
+      "name": "MH6_R_Thigh_Knee",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.3060458
+    },
+    {
+      "name": "MH6_R_Thigh_Knee_axis",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.2033544
+    },
+    {
+      "name": "MH6_R_Thigh_Knee_hub",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1859792
+    },
+    {
+      "name": "MH6_R_Thigh_Lower_tab",
+      "controls": 72,
+      "triangles": 560,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0006704
+    },
+    {
+      "name": "MH6_R_Thigh_Rear_patella",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0490128
+    },
+    {
+      "name": "MH6_R_Shin_Ankle",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 1.022073
+    },
+    {
+      "name": "MH6_R_Shin_Ankle_trim",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.229307
+    },
+    {
+      "name": "MH6_R_Shin_Greave",
+      "controls": 512,
+      "triangles": 15872,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 3.0676063
+    },
+    {
+      "name": "MH6_R_Shin_Heel_hinge",
+      "controls": 312,
+      "triangles": 2400,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.076256
+    },
+    {
+      "name": "MH6_R_Shin_Inset",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1130597
+    },
+    {
+      "name": "MH6_R_Shin_Jade_panel",
+      "controls": 32,
+      "triangles": 700,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0759165
+    },
+    {
+      "name": "MH6_R_Shin_Knee_skirt",
+      "controls": 140,
+      "triangles": 1040,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1285876
+    },
+    {
+      "name": "MH6_R_Shin_Knee_spat",
+      "controls": 100,
+      "triangles": 720,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.067274
+    },
+    {
+      "name": "MH6_R_Shin_Recess",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1187898
+    },
+    {
+      "name": "MH6_R_Shin_Tiger_-1_0",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0037245
+    },
+    {
+      "name": "MH6_R_Shin_Tiger_-1_1",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0044977
+    },
+    {
+      "name": "MH6_R_Shin_Tiger_-1_2",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0061657
+    },
+    {
+      "name": "MH6_R_Shin_Tiger_1_0",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0049434
+    },
+    {
+      "name": "MH6_R_Shin_Tiger_1_1",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0066454
+    },
+    {
+      "name": "MH6_R_Shin_Tiger_1_2",
+      "controls": 250,
+      "triangles": 1984,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0059718
+    },
+    {
+      "name": "MH6_R_Shin_Upper_panel",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0764328
+    },
+    {
+      "name": "MH6_R_Foot_Heel",
+      "controls": 140,
+      "triangles": 1040,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.9645403
+    },
+    {
+      "name": "MH6_R_Foot_Heel_block",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1419198
+    },
+    {
+      "name": "MH6_R_Foot_Heel_inlay",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0150239
+    },
+    {
+      "name": "MH6_R_Foot_Pad_0_pad",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0068263
+    },
+    {
+      "name": "MH6_R_Foot_Pad_0_rim",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0118349
+    },
+    {
+      "name": "MH6_R_Foot_Pad_0_ring",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0103683
+    },
+    {
+      "name": "MH6_R_Foot_Pad_1_pad",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005224
+    },
+    {
+      "name": "MH6_R_Foot_Pad_1_rim",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0090577
+    },
+    {
+      "name": "MH6_R_Foot_Pad_1_ring",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0079352
+    },
+    {
+      "name": "MH6_R_Foot_Pad_2_pad",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.005224
+    },
+    {
+      "name": "MH6_R_Foot_Pad_2_rim",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0090577
+    },
+    {
+      "name": "MH6_R_Foot_Pad_2_ring",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0079352
+    },
+    {
+      "name": "MH6_R_Foot_Pad_3_pad",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0086426
+    },
+    {
+      "name": "MH6_R_Foot_Pad_3_rim",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0149829
+    },
+    {
+      "name": "MH6_R_Foot_Pad_3_ring",
+      "controls": 64,
+      "triangles": 508,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0131263
+    },
+    {
+      "name": "MH6_R_Foot_Paw",
+      "controls": 504,
+      "triangles": 15552,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 3.8123389
+    },
+    {
+      "name": "MH6_R_Foot_Tread",
+      "controls": 16,
+      "triangles": 316,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0722048
+    },
+    {
+      "name": "MH6_R_Foot_Tread_inlay",
+      "controls": 8,
+      "triangles": 188,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0221581
+    }
+  ],
+  "center": [
+    0,
+    5.090000152587891,
+    0
+  ],
+  "angles": {
+    "front": [
+      0,
+      3
+    ],
+    "three_quarter": [
+      32,
+      6
+    ],
+    "side": [
+      90,
+      0
+    ],
+    "back": [
+      180,
+      3
+    ],
+    "rear_quarter": [
+      -147,
+      6
+    ],
+    "low": [
+      -25,
+      -9
+    ],
+    "top": [
+      0,
+      89.999
+    ],
+    "bottom": [
+      0,
+      -89.999
+    ],
+    "clay": [
+      28,
+      6
+    ],
+    "bust": [
+      -17,
+      4
+    ]
+  },
+  "span": 11.34,
+  "reference": "docs/references/approved/\u4eba\u5f62/exec-e622bdaa-9929-4039-b35c-80dc80e1b7d5.png",
+  "head": "assets/blender/menghu-head-h6.blend"
+}

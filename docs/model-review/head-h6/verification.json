@@ -1,0 +1,18 @@
+{
+  "meshes": 21,
+  "triangles": 224736,
+  "materials": 13,
+  "glb_bytes": 4124636,
+  "passed": true,
+  "checks": [
+    "closed parts",
+    "offline GLB parity",
+    "desktop",
+    "mobile",
+    "six views",
+    "shading",
+    "overlay",
+    "zoom",
+    "orbit"
+  ]
+}

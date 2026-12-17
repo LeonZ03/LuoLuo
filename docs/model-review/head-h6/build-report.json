@@ -1,0 +1,246 @@
+{
+  "revision": "H6.1",
+  "visual_approval": false,
+  "meshes": 21,
+  "triangles": 224736,
+  "audit": [
+    {
+      "name": "MHW_H6_Crown",
+      "controls": 1146,
+      "triangles": 36608,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.7249785
+    },
+    {
+      "name": "MHW_H6_Inner_casting",
+      "controls": 576,
+      "triangles": 4416,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 3.3202968
+    },
+    {
+      "name": "MHW_H6_Head_socket",
+      "controls": 864,
+      "triangles": 6720,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.4043602
+    },
+    {
+      "name": "MHW_H6_Chin_return",
+      "controls": 560,
+      "triangles": 4320,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.3273474
+    },
+    {
+      "name": "MHW_H6_Graphite_visor",
+      "controls": 490,
+      "triangles": 15616,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.1066273
+    },
+    {
+      "name": "MHW_H6_R_Guard",
+      "controls": 424,
+      "triangles": 13504,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0642704
+    },
+    {
+      "name": "MHW_H6_R_Mark_1",
+      "controls": 81,
+      "triangles": 1152,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0001495
+    },
+    {
+      "name": "MHW_H6_R_Mark_2",
+      "controls": 81,
+      "triangles": 1152,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000204
+    },
+    {
+      "name": "MHW_H6_R_Mark_3",
+      "controls": 81,
+      "triangles": 1152,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 8.27e-05
+    },
+    {
+      "name": "MHW_H6_R_Pivot",
+      "controls": 720,
+      "triangles": 5600,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0273092
+    },
+    {
+      "name": "MHW_H6_R_Optic",
+      "controls": 256,
+      "triangles": 7936,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0167499
+    },
+    {
+      "name": "MHW_H6_R_Orbital_frame",
+      "controls": 336,
+      "triangles": 10688,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0365009
+    },
+    {
+      "name": "MHW_H6_L_Guard",
+      "controls": 424,
+      "triangles": 13504,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0642704
+    },
+    {
+      "name": "MHW_H6_L_Mark_1",
+      "controls": 81,
+      "triangles": 1152,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0001495
+    },
+    {
+      "name": "MHW_H6_L_Mark_2",
+      "controls": 81,
+      "triangles": 1152,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.000204
+    },
+    {
+      "name": "MHW_H6_L_Mark_3",
+      "controls": 81,
+      "triangles": 1152,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 8.27e-05
+    },
+    {
+      "name": "MHW_H6_L_Pivot",
+      "controls": 720,
+      "triangles": 5600,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0273092
+    },
+    {
+      "name": "MHW_H6_L_Optic",
+      "controls": 256,
+      "triangles": 7936,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0167499
+    },
+    {
+      "name": "MHW_H6_L_Orbital_frame",
+      "controls": 336,
+      "triangles": 10688,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0365009
+    },
+    {
+      "name": "MHW_H6_Silver_bridge",
+      "controls": 680,
+      "triangles": 21696,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0210974
+    },
+    {
+      "name": "MHW_H6_Scalloped_mask",
+      "controls": 1658,
+      "triangles": 52992,
+      "open_or_nonmanifold": 0,
+      "degenerate": 0,
+      "self_intersections": 0,
+      "volume": 0.0372128
+    }
+  ],
+  "center": [
+    0,
+    1.1062690019607544,
+    0
+  ],
+  "span": 2.6470588235294117,
+  "angles": {
+    "front": [
+      0,
+      8.5
+    ],
+    "three_quarter": [
+      -23,
+      10
+    ],
+    "side": [
+      90,
+      0
+    ],
+    "reference_side": [
+      72,
+      7
+    ],
+    "back": [
+      180,
+      -4
+    ],
+    "back_three_quarter": [
+      -144,
+      -6
+    ],
+    "top": [
+      0,
+      89.999
+    ],
+    "clay": [
+      -32,
+      9
+    ],
+    "low": [
+      30,
+      -16
+    ],
+    "bottom": [
+      0,
+      -89.999
+    ]
+  },
+  "source_reference": "docs/references/head-multiview-20260915/head-study-v3.png"
+}

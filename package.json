@@ -1,0 +1,20 @@
+{
+  "name": "luoluo-mech-archive",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "猛虎王 H6.1 人形模型与头雕离线预览",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "dev": "npm run build && vite dist --host 127.0.0.1",
+    "build": "node scripts/build-head-h6.mjs && node scripts/build-humanoid-h6.mjs",
+    "preview": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "launch": "node scripts/launch.mjs",
+    "stop": "node scripts/stop.mjs",
+    "test": "npm run build && node --test tests/server.test.js && node scripts/verify-head-h6.mjs --assets-only && node scripts/verify-humanoid-h6.mjs --assets-only",
+    "test:e2e": "npm run build && node scripts/verify-head-h6.mjs --viewer-only && node scripts/verify-humanoid-h6.mjs --viewer-only"
+  },
+  "dependencies": { "three": "0.186.0" },
+  "devDependencies": { "vite": "8.3.0", "@playwright/test": "1.63.0" }
+}

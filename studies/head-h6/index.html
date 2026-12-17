@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>猛虎王 · 人形头部 H6.1</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <div class="name"><h1>猛虎王</h1><span>人形头部</span><small>H6.1</small></div>
+    <nav aria-label="下载模型">
+      <a href="./models/head.glb" download="menghu-head-h6.glb">下载 GLB</a>
+      <a href="./menghu-head-h6.blend" download>Blender 源文件</a>
+    </nav>
+  </header>
+  <main>
+    <div class="bar">
+      <div class="group" role="group" aria-label="材质">
+        <button data-mode="paint" aria-pressed="true">原色</button>
+        <button data-mode="clay" aria-pressed="false">灰模</button>
+        <button data-mode="wire" aria-pressed="false">线框</button>
+      </div>
+      <div class="compare">
+        <input id="opacity" type="range" min="0" max="100" value="48" aria-label="定稿不透明度" hidden>
+        <button id="compare" aria-pressed="false">正面叠图</button>
+      </div>
+    </div>
+    <section id="stage" aria-label="拖动旋转头部，滚动或双指缩放">
+      <img id="preview" src="./front.png" alt="头部正面渲染">
+      <canvas id="overlay" width="440" height="440" hidden aria-hidden="true"></canvas>
+    </section>
+    <div class="bar lower">
+      <p id="status" role="status">正在载入模型…</p>
+      <div class="group poses" role="group" aria-label="视角">
+        <button data-view="front" aria-pressed="true">正面</button>
+        <button data-view="three_quarter">斜侧</button>
+        <button data-view="side">侧面</button>
+        <button data-view="back">背面</button>
+        <button data-view="top">俯视</button>
+        <button data-view="low">仰视</button>
+      </div>
+      <div class="group zoom">
+        <button id="out" aria-label="缩小">−</button>
+        <button id="reset">复位</button>
+        <button id="in" aria-label="放大">＋</button>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <a href="../humanoid-h6/index.html">返回人形全身</a>
+    <a href="./concept.png" target="_blank" rel="noopener">查看六视图定稿 ↗</a>
+  </footer>
+  <script src="./viewer.js"></script>
+</body>
+</html>
