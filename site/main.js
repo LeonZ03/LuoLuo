@@ -1,3 +1,5 @@
+import portrait from './art/portrait.webp';
+
 const $ = selector => document.querySelector(selector);
 const all = selector => document.querySelectorAll(selector);
 const roster = {
@@ -6,9 +8,6 @@ const roster = {
 };
 const factions = {beasts:'猛兽族', cars:'机车族'};
 const available = '猛虎王';
-import poster from './art/figure.webp';
-import portrait from './art/portrait.webp';
-$('#poster').src = poster;
 
 function select(name) {
   const clan = document.body.dataset.clan;

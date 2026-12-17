@@ -10,6 +10,7 @@
     "build": "node scripts/build-head-h6.mjs && node scripts/build-humanoid-h6.mjs && npm run build:pages",
     "build:pages": "node tools/build-pages.mjs",
     "test:pages": "npm run build:pages && node tools/check-pages.mjs",
+    "check:live": "node tools/check-live.mjs",
     "preview": "node scripts/serve.mjs",
     "start": "node scripts/serve.mjs",
     "launch": "node scripts/launch.mjs",
