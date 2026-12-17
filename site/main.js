@@ -1,4 +1,6 @@
 import portrait from './art/portrait.webp';
+import hand from './art/hand.webp';
+import mount from './art/mount.webp';
 
 const $ = selector => document.querySelector(selector);
 const all = selector => document.querySelectorAll(selector);
@@ -78,11 +80,26 @@ document.addEventListener('fullscreenchange',()=>{
 
 const viewport = $('#viewport');
 const controls = all('[data-action]');
+const image = $('#poster');
+const stills = {full:image.src,head:portrait,hand,mount};
+const views = all('.views button');
 function previewOnly() {
   viewport.dataset.state='poster';
-  $('#poster').hidden=false;
+  image.hidden=false;
   $('#status').textContent='静态预览';
   controls.forEach(b=>b.disabled=true);
+  for(const b of views){
+    b.disabled=false;
+    b.onclick=()=>{
+      const key=b.dataset.action;
+      image.src=stills[key];
+      image.alt='猛虎王'+b.textContent+'渲染图';
+      viewport.dataset.focus=key;
+      views.forEach(option=>option.setAttribute('aria-pressed',String(option===b)));
+    };
+  }
+  const focus=viewport.dataset.focus || 'full';
+  document.querySelector('.views [data-action="'+focus+'"]').click();
 }
 controls.forEach(b=>b.disabled=true);
 import('./figure.js').then(async ({show})=>{

@@ -77,7 +77,10 @@ h1:after{position:absolute;inset:0;content:attr(data-name);background:inherit;ba
 #viewport{position:absolute;inset:1% 10% 7% 2%;isolation:isolate}
 #viewport:before{content:"";position:absolute;bottom:-2%;left:50%;width:60%;height:9%;background:radial-gradient(ellipse,#020619cc,transparent 68%);transform:translateX(-50%);z-index:-1}
 #viewport:not([data-focus=full]):before{display:none}
-#viewport[data-focus]:not([data-focus=full]) canvas{
+#viewport[data-focus]:not([data-focus=full]) #poster{
+  max-width:100%;width:auto;max-height:100%;height:auto;aspect-ratio:1;margin:auto;object-fit:contain
+}
+#viewport[data-focus]:not([data-focus=full]) :is(canvas,#poster){
   mask-image:linear-gradient(90deg,transparent,#000 13%,#000 90%,transparent),
     linear-gradient(transparent,#000 7%,#000 94%,transparent);
   mask-composite:intersect
@@ -97,7 +100,8 @@ canvas:active{cursor:grabbing}
 .orbit svg{width:24px;height:24px}
 .orbit>svg{width:30px}
 .orbit button{color:var(--gold)}
-#viewport[data-state=poster]~:is(.rail,.views),#viewport[data-state=poster]~.orbit :is(button,svg),#viewport[data-state=poster] canvas{display:none}
+#viewport[data-state=poster]~.rail,#viewport[data-state=poster]~.orbit :is(button,svg),#viewport[data-state=poster] canvas{display:none}
+@media(min-width:851px){#viewport[data-state=poster]~.views{transform:translateY(-50%)}}
 .roster{padding-block:clamp(10px,1.7vh,27px) max(2.6vh,env(safe-area-inset-bottom));background:linear-gradient(#0c142ad9,#070c1d);border-top:1px solid var(--edge)}
 .directory{gap:18px;margin-bottom:clamp(10px,1.7vh,24px)}
 .directory>span{color:#8aabdc;flex:1}
@@ -166,7 +170,8 @@ dialog p{font-size:16px;line-height:1.8;color:#d7dff2;margin-top:10px}
   .views button:last-child{border-right-width:1px}
   .views button[aria-pressed=true]{box-shadow:inset 0 -2px var(--glint)}
   .orbit{display:none}
-  #viewport[data-state=poster]~.orbit{display:flex}
+  #viewport[data-state=poster]{inset-inline:3%}
+  #viewport[data-state=poster]~.orbit{display:flex;left:auto;right:1em;top:0;bottom:auto;transform:none;font-size:12px}
   .dossier{width:auto;margin:20px var(--space) 26px;position:relative}
   .rank{font-size:13px;letter-spacing:.12em}
   .rank:after{width:58px}

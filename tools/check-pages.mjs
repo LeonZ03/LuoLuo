@@ -40,7 +40,8 @@ try {
   assert.equal(await viewport.getAttribute('data-state'),'ready');
   if(process.argv.includes('--posters')){
     // Render the exact default and close-up views against transparency for non-WebGL visitors.
-    for(const [file,pose,width,height] of [['figure','full',1020,1314],['portrait','head',600,600]]){
+    const frames=[['figure','full',1020,1314],['portrait','head',600,600],['hand','hand',900,900],['mount','mount',900,900]];
+    for(const [file,pose,width,height] of frames){
       await page.addStyleTag({content:'#viewport{position:fixed!important;inset:0 auto auto 0!important;width:'+width+'px!important;height:'+height+'px!important;z-index:10}'});
       const data=await page.evaluate(async pose=>{
         await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
@@ -96,7 +97,12 @@ try {
     await page.addInitScript(()=>{HTMLCanvasElement.prototype.getContext=()=>null});
     await page.reload();
     await page.waitForSelector('[data-state=poster]');
-    assert.ok(await page.locator('#poster').evaluate(i=>i.naturalWidth>0));
+    for(const pose of ['head','hand','mount','full']){
+      await click('[data-action='+pose+']');
+      assert.equal(await viewport.getAttribute('data-focus'),pose);
+      await page.locator('#poster').evaluate(img=>img.decode());
+      assert.ok(await page.locator('#poster').evaluate(img=>img.naturalWidth>0));
+    }
     await click('[data-faction=cars]');
     assert.ok(await page.locator('#sealed').isVisible());
     console.log('Pages passed. Desktop, mobile, detail views, controls, both factions, poster and GLB match.');
