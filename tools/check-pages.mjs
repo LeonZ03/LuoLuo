@@ -60,6 +60,9 @@ try {
       await page.screenshot({path:out+'/'+name+'.png',fullPage:true});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),name+' horizontal overflow');
     };
+    // Decorative lettering must not repeat the character name in a screen reader.
+    const namedHeading=name=>page.getByRole('heading',{name,exact:true,level:1}).count();
+    assert.equal(await namedHeading('猛虎王'),1);
     await snap('desktop',1440,900);
     await snap('laptop',1280,720);
     await snap('phone',390,844);
@@ -92,6 +95,7 @@ try {
     await snap('locked',1280,800);
     await click('[data-name="急先锋"]');
     assert.equal(await page.locator('#hero').textContent(),'急先锋');
+    assert.equal(await namedHeading('急先锋'),1);
     await click('#back');
     assert.ok(await page.locator('canvas').isVisible());
     await page.addInitScript(()=>{HTMLCanvasElement.prototype.getContext=()=>null});

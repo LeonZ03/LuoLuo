@@ -57,8 +57,8 @@ h1{font-size:clamp(68px,min(7.7vw,11.7vh),162px);line-height:1.17;position:relat
   font-weight:1000;-webkit-text-stroke:.037em transparent;
   background:linear-gradient(178deg,#fffde9 8%,#ffe587 47%,#ffae34 52%,#ffd15c 84%);
   background-clip:text;color:transparent;filter:drop-shadow(0 5px 0 #812014) drop-shadow(0 6px 14px #020618cc)}
-h1:before{position:absolute;inset:0;content:attr(data-name);-webkit-text-stroke:.085em #ed4d1e;color:#ed4d1e;z-index:-1}
-h1:after{position:absolute;inset:0;content:attr(data-name);background:inherit;background-clip:text;-webkit-text-stroke:.009em #ffef96}
+h1:before{position:absolute;inset:0;content:attr(data-name);content:attr(data-name) / "";-webkit-text-stroke:.085em #ed4d1e;color:#ed4d1e;z-index:-1}
+h1:after{position:absolute;inset:0;content:attr(data-name);content:attr(data-name) / "";background:inherit;background-clip:text;-webkit-text-stroke:.009em #ffef96}
 .position{display:flex;gap:1em;align-items:center;font-size:clamp(19px,1.7vw,32px);font-weight:700;letter-spacing:.2em;color:#fff9eb}
 .position:before{content:"";width:.25em;height:.78em;background:var(--accent);box-shadow:.38em 0 var(--glint);transform:skewX(-18deg)}
 #bio p{margin-top:clamp(12px,2vh,26px);font-size:clamp(14px,1.15vw,23px);color:#d7dff2;line-height:1.95;letter-spacing:.04em;text-shadow:0 1px 4px #090e21}

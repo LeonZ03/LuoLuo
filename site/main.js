@@ -18,6 +18,7 @@ function select(name) {
   for (const el of all('#bio,.stage')) el.hidden = locked;
   for (const el of all('#sealed,.seal')) el.hidden = !locked;
   $('#hero').textContent = $('#hero').dataset.name = name;
+  $('#hero').setAttribute('aria-label',name);
   $('#rank').textContent = factions[clan] + (locked ? '' : ' · 战王');
   $('.rank use').setAttribute('href','#'+clan);
   all('.card').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.name === name)));
