@@ -1,6 +1,8 @@
-# 猛虎王 · 人形 H6.1
+# 百变机兽之洛洛历险记 · 角色档案
 
-《洛洛历险记》猛虎王的静态三维模型，包含可编辑的 Blender 工程、GLB 和离线预览工具。全身与独立头雕使用同一组头部网格，均未绑定骨骼。
+角色按猛兽族和机车族分组，目前开放猛虎王人形档案，其余角色标为未解锁。页面的星云背景和金红字效参考 2008 年版[第 18 集《骄兵之计》](https://www.bilibili.com/video/BV1iT4y1K7ki/?p=19&t=1214)，[角色和绝招名称](https://zh.wikipedia.org/wiki/百变机兽之洛洛历险记)沿用原版。
+
+猛虎王人形 H6.2 与独立头雕 H6.1 共用同一组头部网格，均为未绑定骨骼的静态模型。
 
 ![人形正面、斜侧与背面](docs/model-review/humanoid-h6/preview.png)
 
@@ -18,10 +20,13 @@ npm ci
 npm run build
 ```
 
-构建后双击 `public/index.html` 即可离线查看，也可以运行 `npm start` 后打开 [本地预览](http://127.0.0.1:4173/)。拖动旋转、滚轮缩放。选中“肩甲”再点“布线”，可查看细分前的四边形网格。
+运行 `npm start` 后打开[本地角色档案](http://127.0.0.1:4173/)。拖动旋转、滚轮或双指缩放，点选头部、手部和尾根查看局部。
+
+构建后双击 `public/index.html` 可以离线查看，另有模型下载和布线工具。选中“肩甲”再点“布线”，可查看细分前的四边形网格。
 
 ## 工程结构
 
+- `site/` 是角色档案网页，`tools/` 包含网站构建与验证。见 [Cloudflare Pages 与 GitHub 部署](docs/deployment.md)。
 - `assets/blender/` 存放可编辑的全身和头雕。
 - `docs/model-review/` 存放 GLB、渲染图和网格检查结果。重建步骤见[人形全身](docs/model-review/humanoid-h6/README.md)与[头雕](docs/model-review/head-h6/README.md)。
 - `studies/` 和 `scripts/` 包含预览页面、Blender 建模脚本及验证工具。`docs/references/` 提供预览使用的设定图。

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c1124">
+  <meta name="description" content="《百变机兽之洛洛历险记》角色档案。查看猛兽族和机车族角色，旋转观察猛虎王的人形模型、剑齿和背部装甲。">
+  <link rel="icon" href="./art/crest.svg" type="image/svg+xml">
+  <title>猛虎王 · 百变机兽之洛洛历险记 · 角色档案</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-clan="beasts">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="beasts" viewBox="-34 311 68 65"><path fill="currentColor" fill-rule="evenodd" d="M0 320 14 313 12 324 29 319 24 334 18 341 7 346 0 352-7 346-18 341-24 334-29 319-12 324-14 313ZM2 333 6 329 19 324 15 329ZM-2 333-6 329-19 324-15 329ZM2 341 3 337 12 334 9 339ZM-2 341-3 337-12 334-9 339ZM0 355 6 349 20 342 25 335 33 345 26 357 21 350 10 353 3 359-3 359-10 353-21 350-26 357-33 345-25 335-20 342-6 349ZM0 361 7 361 10 358 19 355 21 360 15 374 4 368-4 368-15 374-21 360-19 355-10 358-7 361Z"/></symbol>
+    <symbol id="cars" viewBox="0 0 36 36"><path fill="currentColor" fill-rule="evenodd" d="M4 12 9 4H27L32 12 35 14V26H31V30H25V26H11V30H5V26H1V14ZM7 13 11 7H25L29 13ZM4 16 12 18 14 21 5 20ZM32 16 24 18 22 21 31 20Z"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><path d="M6.7 10V7.6a5.3 5.3 0 0 1 10.6 0V10" fill="none" stroke="currentColor" stroke-width="2.4"/><path fill="currentColor" fill-rule="evenodd" d="M4 9H20L21 10V21L20 22H4L3 21V10ZM11 16.4a1.8 1.8 0 1 1 2 0V19H11Z"/></symbol>
+    <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="reset" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.1 7M3 4v7h7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></symbol>
+    <symbol id="collapse" viewBox="0 0 24 24"><path d="M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M9.3 9a2.8 2.8 0 1 1 4.4 2.3Q12 12.3 12 14M12 17v.2"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="orbit" viewBox="0 0 32 24"><path d="m6 15 5 3-5 3M10 18C-8 14 4 6 16 6s22 9 5 12"/><path d="m15 4 3 2-3 2"/></symbol>
+    <symbol id="claw" viewBox="0 0 32 32"><path fill="currentColor" d="M1 25C8 12 13 7 24 3L12 14l2 1ZM6 29Q20 10 30 9L20 19h3ZM15 30l15-13-5 8h-3Z"/></symbol>
+    <symbol id="wing" viewBox="0 0 32 32"><path fill="currentColor" d="m15 27-3-7-7-4-4-11 12 7ZM17 27l3-7 7-4 4-11-12 7ZM11 25l-6-4-2-4 7 4ZM21 25l6-4 2-4-7 4Z"/></symbol>
+  </svg>
+  <div id="archive">
+    <header>
+      <div class="brand" aria-label="百变机兽之洛洛历险记 角色档案">
+        <div class="wordmark" aria-hidden="true"><small>百变机兽</small><strong>洛洛历险记</strong></div>
+        <span>角色档案</span>
+      </div>
+      <nav aria-label="阵营">
+        <button data-faction="beasts" aria-pressed="true"><svg aria-hidden="true"><use href="#beasts"/></svg>猛兽族</button>
+        <button data-faction="cars" aria-pressed="false"><svg aria-hidden="true"><use href="#cars"/></svg>机车族</button>
+      </nav>
+      <div class="utils">
+        <button id="help" aria-label="查看操作说明" title="操作说明"><svg class="line" aria-hidden="true"><use href="#info"/></svg></button>
+        <button id="fullscreen" aria-label="全屏查看" title="全屏查看"><svg class="line" aria-hidden="true"><use href="#expand"/></svg></button>
+      </div>
+    </header>
+    <main>
+      <section class="dossier" aria-labelledby="hero">
+        <div class="rank"><svg aria-hidden="true"><use href="#beasts"/></svg><span id="rank">猛兽族 · 战王</span></div>
+        <h1 id="hero" data-name="猛虎王" aria-live="polite">猛虎王</h1>
+        <div id="bio">
+          <div class="position">雷霆殿城主</div>
+          <p>猛兽族三大战王之一，统领黑豹兽大军。<br>以速度见长，善用计谋，手持一对剑齿。</p>
+          <div class="divider">绝招</div>
+          <div class="moves">
+            <button data-move="storm"><svg aria-hidden="true"><use href="#claw"/></svg>暴风星云裂<svg class="line" aria-hidden="true"><use href="#right"/></svg></button>
+            <button data-move="wings"><svg aria-hidden="true"><use href="#wing"/></svg>猛虎天翼<svg class="line" aria-hidden="true"><use href="#right"/></svg></button>
+          </div>
+        </div>
+        <div id="sealed" hidden>
+          <div class="position">档案未解锁</div>
+          <button id="back">查看猛虎王<svg class="line" aria-hidden="true"><use href="#right"/></svg></button>
+        </div>
+      </section>
+      <section class="stage" aria-label="猛虎王人形模型">
+        <div id="viewport">
+          <img id="poster" alt="猛虎王人形全身" fetchpriority="high">
+        </div>
+        <div class="rail">
+          <button data-action="in" aria-label="放大" title="放大"><svg class="line" aria-hidden="true"><use href="#plus"/></svg></button>
+          <button data-action="out" aria-label="缩小" title="缩小"><svg class="line" aria-hidden="true"><use href="#minus"/></svg></button>
+          <button data-action="reset" aria-label="恢复默认视角" title="恢复默认视角"><svg class="line" aria-hidden="true"><use href="#reset"/></svg></button>
+        </div>
+        <div class="orbit">
+          <button data-action="prev" aria-label="向左旋转"><svg class="line" aria-hidden="true"><use href="#left"/></svg></button>
+          <svg class="line" aria-hidden="true"><use href="#orbit"/></svg>
+          <span id="status" role="status">载入模型中</span>
+          <button data-action="next" aria-label="向右旋转"><svg class="line" aria-hidden="true"><use href="#right"/></svg></button>
+        </div>
+        <div class="views" aria-label="模型视角" role="group">
+          <button data-action="full" aria-pressed="true">全身</button>
+          <button data-action="head">头部</button>
+          <button data-action="hand">手部</button>
+          <button data-action="mount">尾根</button>
+        </div>
+      </section>
+      <div class="seal" hidden aria-hidden="true"><svg><use href="#lock"/></svg></div>
+    </main>
+    <section class="roster" aria-labelledby="rosterTitle">
+      <div class="directory"><h2 id="rosterTitle">角色一览</h2><span aria-hidden="true"></span><p id="progress"></p></div>
+      <div id="cards"></div>
+    </section>
+  </div>
+  <dialog aria-labelledby="sheetTitle">
+    <button id="dismiss" aria-label="关闭"><svg class="line" aria-hidden="true"><use href="#cross"/></svg></button>
+    <small id="sheetTag"></small>
+    <h2 id="sheetTitle"></h2>
+    <div id="copy"></div>
+  </dialog>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
